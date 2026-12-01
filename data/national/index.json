@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-28T17:58:54.822Z",
+  "updatedAt": "2026-12-01T01:10:25.633Z",
   "quizzes": [
+    {
+      "id": "sport-quiz-of-the-week-november-30-2026",
+      "url": "https://www.thenationalnews.com/sport/2026/11/30/sport-quiz-of-the-week-november-30-2026/",
+      "title": "Sport quiz of the week: November 30, 2026",
+      "description": "Test your knowledge of what happened over the past few days in the world of sport",
+      "image": "https://www.thenationalnews.com/resizer/v2/RQPHLI7QINA5PF6V26BTENQ4MU.png?auth=90a5df0c05ed4374d0a302ea90002e3997edc383e09f13887afaa6b820d6a478&smart=true&width=1200&height=630",
+      "publishedAt": "2026-11-30T08:32:13.85Z"
+    },
     {
       "id": "sport-quiz-of-the-week-november-23-2026",
       "url": "https://www.thenationalnews.com/sport/2026/11/23/sport-quiz-of-the-week-november-23-2026/",
