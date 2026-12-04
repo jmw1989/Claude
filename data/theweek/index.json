@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T10:00:20.577Z",
+  "updatedAt": "2026-12-04T15:29:41.468Z",
   "quizzes": [
+    {
+      "id": "quiz-of-the-week-28-november-4-december",
+      "url": "https://theweek.com/puzzles/quiz-of-the-week-28-november-4-december",
+      "title": "Quiz of The Week: 28 November - 4 December",
+      "description": "Have you been paying attention to The Week’s news?",
+      "image": "https://cdn.mos.cms.futurecdn.net/vDRb7Pvr3dtimmecVTNc9-2000-80.jpg",
+      "publishedAt": "2026-12-04T13:19:04Z"
+    },
     {
       "id": "quiz-of-the-week-21-27-november",
       "url": "https://theweek.com/puzzles/quiz-of-the-week-21-27-november",
@@ -152,14 +160,6 @@
       "description": "Have you been paying attention to The Week’s news?",
       "image": "https://cdn.mos.cms.futurecdn.net/9amru7fH9Qf8b8gsw7EFEV-2000-80.jpg",
       "publishedAt": "2026-07-24T09:17:35Z"
-    },
-    {
-      "id": "quiz-of-the-week-11-17-july",
-      "url": "https://theweek.com/puzzles/quiz-of-the-week-11-17-july",
-      "title": "Quiz of The Week: 11 – 17 July",
-      "description": "Have you been paying attention to The Week’s news?",
-      "image": "https://cdn.mos.cms.futurecdn.net/ght6YvVcgeKAP7fcrm59Sa-2000-80.jpg",
-      "publishedAt": "2026-07-17T10:48:21Z"
     }
   ]
 }

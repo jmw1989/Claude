@@ -1,0 +1,88 @@
+{
+  "source": "QuizQuizQuiz",
+  "url": "https://quizquizquiz.com/friday/",
+  "fetchedAt": "2026-12-04T15:28:59.307Z",
+  "fetchedVia": "jina",
+  "title": "The QuizQuizQuiz Friday Quiz, 4th December 2026",
+  "quizId": "1316",
+  "submitUrl": "https://quizquizquiz.com/friday/submit",
+  "hidden": {
+    "quiz_id": "1316",
+    "email": "",
+    "key": "",
+    "time-taken": "0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "q": "In which country is the wine region of Yarra Valley?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-1-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "q": "Who went to the Underworld to rescue Eurydice, failing at the last moment when he turned back to look at her?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-2-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "q": "\"Fist my bump\" is a line from which hit 2026 sci-fi film?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-3-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "q": "Whose last ever appearance on stage was on May 19th, 2007 at Madison Square Garden, singing a short section of the song 'Little Fat Man'?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-4-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "q": "On the original Genus edition of 'Trivial Pursuit' - name five of the six categories. Wording needs to be precise.",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-5-0",
+          "label": "Trivial Pursuit category 1"
+        },
+        {
+          "name": "answer-5-1",
+          "label": "Trivial Pursuit category 2"
+        },
+        {
+          "name": "answer-5-2",
+          "label": "Trivial Pursuit category 3"
+        },
+        {
+          "name": "answer-5-3",
+          "label": "Trivial Pursuit category 4"
+        },
+        {
+          "name": "answer-5-4",
+          "label": "Trivial Pursuit category 5"
+        }
+      ]
+    }
+  ]
+}

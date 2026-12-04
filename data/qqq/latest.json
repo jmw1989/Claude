@@ -1,13 +1,13 @@
 {
   "source": "QuizQuizQuiz",
   "url": "https://quizquizquiz.com/friday/",
-  "fetchedAt": "2026-11-27T16:26:46.304Z",
+  "fetchedAt": "2026-12-04T15:28:59.307Z",
   "fetchedVia": "jina",
-  "title": "The QuizQuizQuiz Friday Quiz, 27th November 2026",
-  "quizId": "1314",
+  "title": "The QuizQuizQuiz Friday Quiz, 4th December 2026",
+  "quizId": "1316",
   "submitUrl": "https://quizquizquiz.com/friday/submit",
   "hidden": {
-    "quiz_id": "1314",
+    "quiz_id": "1316",
     "email": "",
     "key": "",
     "time-taken": "0"
@@ -15,7 +15,7 @@
   "questions": [
     {
       "number": 1,
-      "q": "On the human hand, which finger is between the middle finger and the thumb?",
+      "q": "In which country is the wine region of Yarra Valley?",
       "image": null,
       "fields": [
         {
@@ -26,7 +26,7 @@
     },
     {
       "number": 2,
-      "q": "\"Just one more thing\" was the catchphrase of which TV detective played by Peter Falk?",
+      "q": "Who went to the Underworld to rescue Eurydice, failing at the last moment when he turned back to look at her?",
       "image": null,
       "fields": [
         {
@@ -37,7 +37,7 @@
     },
     {
       "number": 3,
-      "q": "A 2025 best-selling book is 'Careless People: A Story of Where I Used to Work' by Sarah Wynn-Williams. Where did she used to work?",
+      "q": "\"Fist my bump\" is a line from which hit 2026 sci-fi film?",
       "image": null,
       "fields": [
         {
@@ -48,7 +48,7 @@
     },
     {
       "number": 4,
-      "q": "Which poet's last words, in November 1953, are often reported to have been \"I’ve had eighteen straight whiskies, I think that’s the record\"?",
+      "q": "Whose last ever appearance on stage was on May 19th, 2007 at Madison Square Garden, singing a short section of the song 'Little Fat Man'?",
       "image": null,
       "fields": [
         {
@@ -59,28 +59,28 @@
     },
     {
       "number": 5,
-      "q": "Name five counties of either the Republic of Ireland or Northern Ireland which have a double-letter in their English name (as in, two of the same letter next to each other).",
+      "q": "On the original Genus edition of 'Trivial Pursuit' - name five of the six categories. Wording needs to be precise.",
       "image": null,
       "fields": [
         {
           "name": "answer-5-0",
-          "label": "Irish county with double letter 1"
+          "label": "Trivial Pursuit category 1"
         },
         {
           "name": "answer-5-1",
-          "label": "Irish county with double letter 2"
+          "label": "Trivial Pursuit category 2"
         },
         {
           "name": "answer-5-2",
-          "label": "Irish county with double letter 3"
+          "label": "Trivial Pursuit category 3"
         },
         {
           "name": "answer-5-3",
-          "label": "Irish county with double letter 4"
+          "label": "Trivial Pursuit category 4"
         },
         {
           "name": "answer-5-4",
-          "label": "Irish county with double letter 5"
+          "label": "Trivial Pursuit category 5"
         }
       ]
     }
