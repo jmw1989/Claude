@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T01:10:23.765Z",
+  "updatedAt": "2026-12-04T10:00:20.250Z",
   "quizzes": [
+    {
+      "id": "cmwy48g38gvdo",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy48g38gvdo",
+      "title": "BBC News weekly quiz: Who gave Donald Trump a rug with his face woven into it?",
+      "description": "How much attention did you pay to what happened in the world over the past seven days?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0d56/live/d5fa4060-ef47-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-03T19:18:01.694Z"
+    },
     {
       "id": "c6m2lv9yy72yo",
       "url": "https://www.bbc.co.uk/news/articles/c6m2lv9yy72yo",
@@ -165,15 +173,6 @@
       "description": "How much attention did you pay to what happened in the world over the past seven days?",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cfdd/live/da6f0690-86c3-11f1-8c61-e72dd81a46e3.jpg",
       "publishedAt": "2026-07-23T18:46:40.523Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "cqlx34vg4y5o",
-      "url": "https://www.bbc.co.uk/news/articles/cqlx34vg4y5o",
-      "title": "BBC News quiz of the week: What name did scientists give this $50m dinosaur?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e4aa/live/5cadeae0-8129-11f1-bee8-53ce494e1abc.jpg",
-      "publishedAt": "2026-07-16T16:26:27.817Z",
       "hasRiddle": true
     }
   ]

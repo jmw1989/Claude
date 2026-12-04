@@ -1,340 +1,24 @@
 {
   "source": "JOE",
-  "week": 531,
-  "title": "The JOE Friday Pub Quiz: week 531",
-  "description": "Welcome to week 531 of the JOE Friday Pub Quiz!",
-  "url": "https://www.joe.co.uk/quiz/the-joe-friday-pub-quiz-week-531-556743",
-  "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-2-Images-2026-11-26T142709.098-1024x573.png",
-  "publishedAt": "2026-11-26T17:00:00.000Z",
-  "fetchedAt": "2026-11-27T16:25:43.299Z",
+  "week": 532,
+  "title": "The JOE Friday Pub Quiz: week 532",
+  "description": "Welcome to week 532 of the JOE Friday Pub Quiz!",
+  "url": "https://www.joe.co.uk/quiz/the-joe-friday-pub-quiz-week-532-557376",
+  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-9-1024x573.png",
+  "publishedAt": "2026-12-03T17:00:00.000Z",
+  "fetchedAt": "2026-12-04T09:59:53.157Z",
   "status": "ok",
   "parser": "embed/wpvq",
   "fetchedVia": "jina",
   "questions": [
     {
-      "q": "The UK's largest cathedral is located in which city?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/AdobeStock_235031055.jpeg",
+      "q": "Ancient Wonder of the World \"The Hanging Gardens of Babylon\" would be located in which modern day country?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2265428589.jpg",
       "options": [
         {
-          "text": "Durham",
+          "text": "Iraq",
           "image": null
         },
-        {
-          "text": "Lincoln",
-          "image": null
-        },
-        {
-          "text": "Liverpool",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 1: General Knowledge"
-    },
-    {
-      "q": "What is the distance between the edge and the centre of a circle called?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-Full-Bleed-2026-11-25T165204.188.png",
-      "options": [
-        {
-          "text": "Radius",
-          "image": null
-        },
-        {
-          "text": "Diameter",
-          "image": null
-        },
-        {
-          "text": "Circumference",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "category": "ROUND 1: General Knowledge"
-    },
-    {
-      "q": "Influencer Max Balegde found himself in hot water this week, after posting a video of himself singing a viral meme song outside 10 Downing Street. Which of these food items featured in the lyrics?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Screenshot-2026-11-25-at-16.29.03.png",
-      "options": [
-        {
-          "text": "Chicken Wings",
-          "image": null
-        },
-        {
-          "text": "Chicken Tenders",
-          "image": null
-        },
-        {
-          "text": "Chicken Nuggets",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 1: General Knowledge"
-    },
-    {
-      "q": "Which country is this?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/2-Images-Split-Horizontal-2026-11-25T164157.666.png",
-      "options": [
-        {
-          "text": "Paraguay",
-          "image": null
-        },
-        {
-          "text": "Ecuador",
-          "image": null
-        },
-        {
-          "text": "Uruguay",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "category": "ROUND 1: General Knowledge"
-    },
-    {
-      "q": "According to an iconic 2007 advert, how are Shreddies cereal \"supposedly\" made?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/AdobeStock_808743258_Editorial_Use_Only.jpeg",
-      "options": [
-        {
-          "text": "By grannies knitting",
-          "image": null
-        },
-        {
-          "text": "By basket weavers",
-          "image": null
-        },
-        {
-          "text": "By a team of wool spinners",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "category": "ROUND 1: General Knowledge"
-    },
-    {
-      "q": "Only once in history have England, Wales, Northern Ireland, and Scotland all qualified for the same World Cup. When?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/2250186867.jpg",
-      "options": [
-        {
-          "text": "1958",
-          "image": null
-        },
-        {
-          "text": "1966",
-          "image": null
-        },
-        {
-          "text": "1998",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "category": "ROUND 2: Sport"
-    },
-    {
-      "q": "Who are the most successful club in the UK's ice hockey league history, having won ten domestic league titles?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/AdobeStock_1441800981_Editorial_Use_Only.jpeg",
-      "options": [
-        {
-          "text": "Manchester Storm",
-          "image": null
-        },
-        {
-          "text": "Sheffield Steelers",
-          "image": null
-        },
-        {
-          "text": "Belfast Giants",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "category": "ROUND 2: Sport"
-    },
-    {
-      "q": "Who is Man United's all-time top scorer in the Premier League?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/168612184-1.jpg",
-      "options": [
-        {
-          "text": "Eric Cantona",
-          "image": null
-        },
-        {
-          "text": "Wayne Rooney",
-          "image": null
-        },
-        {
-          "text": "Bruno Fernandes",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "category": "ROUND 2: Sport"
-    },
-    {
-      "q": "From which club did Newcastle United sign Alexander Isak in 2022?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-35.png",
-      "options": [
-        {
-          "text": "Real Sociedad",
-          "image": null
-        },
-        {
-          "text": "AIK Stockholm",
-          "image": null
-        },
-        {
-          "text": "Borussia Dortmund",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "category": "ROUND 2: Sport"
-    },
-    {
-      "q": "Who did Carlos Alcaraz defeat in the final of last week’s ATP Finals, to win the title for the first time in his career?",
-      "image": "https://assets.joe.co.uk/uploads/2026/09/GettyImages-2293857849.jpg",
-      "options": [
-        {
-          "text": "Ben Shelton",
-          "image": null
-        },
-        {
-          "text": "Alexander Zverev",
-          "image": null
-        },
-        {
-          "text": "Jannik Sinner",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "category": "ROUND 2: Sport"
-    },
-    {
-      "q": "Who has just been named the new host of Top Gear?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-36.png",
-      "options": [
-        {
-          "text": "Joe Marler",
-          "image": null
-        },
-        {
-          "text": "Jimmy Carr",
-          "image": null
-        },
-        {
-          "text": "Gordon Ramsay",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 3: Entertainment"
-    },
-    {
-      "q": "Once Upon A Time In Hollywood spinoff \"The Further Mis-Adventures of Cliff Booth\" hits cinemas this month. Who directed it?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-37-1.png",
-      "options": [
-        {
-          "text": "Quentin Tarantino",
-          "image": null
-        },
-        {
-          "text": "Sean Baker",
-          "image": null
-        },
-        {
-          "text": "David Fincher",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 3: Entertainment"
-    },
-    {
-      "q": "Who was the first of these three artists to secure a UK Number 1 single?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-3-Images-3.png",
-      "options": [
-        {
-          "text": "Jessie J",
-          "image": null
-        },
-        {
-          "text": "Justin Bieber",
-          "image": null
-        },
-        {
-          "text": "Bruno Mars",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 3: Entertainment"
-    },
-    {
-      "q": "Which of these three was NOT a coach on season 1 of reality show The Voice UK?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-38-1.png",
-      "options": [
-        {
-          "text": "Cheryl",
-          "image": null
-        },
-        {
-          "text": "Sir Tom Jones",
-          "image": null
-        },
-        {
-          "text": "Danny O'Donoghue",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "category": "ROUND 3: Entertainment"
-    },
-    {
-      "q": "How many years before the events of 'The Lord of the Rings' is Prime Video’s 'The Rings of Power' set?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Screenshot-2026-11-26-at-12.59.55.png",
-      "options": [
-        {
-          "text": "Around 200 years",
-          "image": null
-        },
-        {
-          "text": "Just 70 years",
-          "image": null
-        },
-        {
-          "text": "Around 5,000 years",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 3: Entertainment"
-    },
-    {
-      "q": "Which country uses the below currency, under the code: CHF?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-39-1.png",
-      "options": [
-        {
-          "text": "Belgium",
-          "image": null
-        },
-        {
-          "text": "China",
-          "image": null
-        },
-        {
-          "text": "Switzerland",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 4: Currencies"
-    },
-    {
-      "q": "This is the symbol for the Lira. Which country uses it?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-41.png",
-      "options": [
         {
           "text": "Egypt",
           "image": null
@@ -342,174 +26,490 @@
         {
           "text": "Türkiye",
           "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Named after Albert Einstein, which of the following is the name of a real element on the Periodic Table?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-8.png",
+      "options": [
+        {
+          "text": "Einsteinium",
+          "image": null
         },
         {
-          "text": "Georgia",
+          "text": "Einsteiniumite",
+          "image": null
+        },
+        {
+          "text": "Einstorum",
+          "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "The Democrats enjoyed huge victories in last month’s midterm elections, but how many seats do they now hold in the US Senate?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/AdobeStock_686932101.jpeg",
+      "options": [
+        {
+          "text": "54",
+          "image": null
+        },
+        {
+          "text": "56",
+          "image": null
+        },
+        {
+          "text": "50",
           "image": null
         }
       ],
       "answer": 1,
-      "category": "ROUND 4: Currencies"
+      "category": "ROUND 1: General Knowledge"
     },
     {
-      "q": "Which country uses this currency?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-42.png",
+      "q": "In which Italian city did the billionaire Jeff Bezos stage his wedding last year, prompting a massive local backlash?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-7.png",
       "options": [
         {
-          "text": "India",
+          "text": "Venice",
           "image": null
         },
         {
-          "text": "Philippines",
+          "text": "Rome",
           "image": null
         },
         {
-          "text": "Russia",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 4: Currencies"
-    },
-    {
-      "q": "Which of these countries uses the Euro as its currency?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-43.png",
-      "options": [
-        {
-          "text": "Italy",
-          "image": null
-        },
-        {
-          "text": "Romania",
-          "image": null
-        },
-        {
-          "text": "Czechia",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "category": "ROUND 4: Currencies"
-    },
-    {
-      "q": "What currency is this?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-44-1.png",
-      "options": [
-        {
-          "text": "South Korean Won",
-          "image": null
-        },
-        {
-          "text": "Chinese Yuan",
-          "image": null
-        },
-        {
-          "text": "UAE Dirham",
+          "text": "Florence",
           "image": null
         }
       ],
       "answer": 0,
-      "category": "ROUND 4: Currencies"
+      "category": "ROUND 1: General Knowledge"
     },
     {
-      "q": "Which artist won the 2026 Mercury Prize?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-31-1.png",
+      "q": "Which iconic 20th century painting is Spongebob appearing in a parody of here?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/AdobeStock_461525591_Editorial_Use_Only.jpeg",
       "options": [
         {
-          "text": "Sam Fender",
+          "text": "Harlequin's Carnival, Joan Miro",
           "image": null
         },
         {
-          "text": "RAYE",
+          "text": "Un Mundo, Ángeles Santos",
           "image": null
         },
         {
-          "text": "Olivia Dean",
+          "text": "The Persistence of Memory, Salvador Dali",
+          "image": null
+        }
+      ],
+      "answer": 2,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Who is the highest scoring Dutch player in Premier League history?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2755623853-1.jpg",
+      "options": [
+        {
+          "text": "Jimmy Floyd Hasselbaink",
+          "image": null
+        },
+        {
+          "text": "Robin van Persie",
+          "image": null
+        },
+        {
+          "text": "Ruud van Nistelrooy",
           "image": null
         }
       ],
       "answer": 1,
-      "category": "ROUND 4: Award Winners"
+      "category": "ROUND 2: Sport"
     },
     {
-      "q": "Which of these authors was awarded the Booker Prize for 2026?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/AdobeStock_1776434210_Editorial_Use_Only.jpeg",
+      "q": "How many Premier League games have Manchester United won so far this season?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2195928845.jpg",
       "options": [
         {
-          "text": "M. John Harrison, for The End of Everything",
+          "text": "None",
           "image": null
         },
         {
-          "text": "Rebecca Yarros, for Onyx Storm",
+          "text": "One",
           "image": null
         },
         {
-          "text": "Lucy Steeds, for The Artist",
+          "text": "Two",
+          "image": null
+        }
+      ],
+      "answer": 1,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "Which of these French rugby union stars has just been ruled out of the Six Nations with injury?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2199941099.jpg",
+      "options": [
+        {
+          "text": "Thomas Ramos",
+          "image": null
+        },
+        {
+          "text": "Louis Bielle-Biarrey",
+          "image": null
+        },
+        {
+          "text": "Antoine Dupont",
+          "image": null
+        }
+      ],
+      "answer": 1,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "Pictured here, which tennis star reached the men's singles final at this year's US Open, where he lost to Alexander Zverev?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2254632045.jpg",
+      "options": [
+        {
+          "text": "Ben Shelton",
+          "image": null
+        },
+        {
+          "text": "Joao Fonseca",
+          "image": null
+        },
+        {
+          "text": "Lorenzo Musetti",
           "image": null
         }
       ],
       "answer": 0,
-      "category": "ROUND 4: Award Winners"
+      "category": "ROUND 2: Sport"
     },
     {
-      "q": "Back in 1995, former Doctor Who actor, Peter Capaldi won an Oscar. What category was it for?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-Full-Bleed-2026-11-25T161307.446.png",
+      "q": "After departing Arsenal in the summer, which rival WSL club did Katie McCabe sign for?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2342549241.jpg",
       "options": [
         {
-          "text": "Best Original Screenplay",
+          "text": "London City Lionesses",
           "image": null
         },
         {
-          "text": "Best Supporting Actor",
+          "text": "Manchester City",
           "image": null
         },
         {
-          "text": "Best Live Action Short Film",
+          "text": "Chelsea",
           "image": null
         }
       ],
       "answer": 2,
-      "category": "ROUND 4: Award Winners"
+      "category": "ROUND 2: Sport"
     },
     {
-      "q": "Who is the only musician to have ever been awarded a Nobel Prize?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/AdobeStock_2177647681_Editorial_Use_Only.jpeg",
+      "q": "In Fox sitcom Malcolm in the Middle, who is the eldest of Malcolm's brothers?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-13.37.26.png",
       "options": [
         {
-          "text": "Bob Dylan",
+          "text": "Dewey",
           "image": null
         },
         {
-          "text": "John Lennon",
+          "text": "Reese",
           "image": null
         },
         {
-          "text": "Leonard Cohen",
+          "text": "Francis",
+          "image": null
+        }
+      ],
+      "answer": 2,
+      "category": "ROUND 3: Entertainment"
+    },
+    {
+      "q": "What was Madonna's first ever number one single in the UK?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2851297789.jpg",
+      "options": [
+        {
+          "text": "\"Papa Don't Preach\"",
+          "image": null
+        },
+        {
+          "text": "\"Into the Groove\"",
+          "image": null
+        },
+        {
+          "text": "\"Like a Prayer\"",
+          "image": null
+        }
+      ],
+      "answer": 1,
+      "category": "ROUND 3: Entertainment"
+    },
+    {
+      "q": "Which of these billionaires was the model and actress Jerry Hall married to from 2016 to 2022?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-47.png",
+      "options": [
+        {
+          "text": "Bernard Arnault",
+          "image": null
+        },
+        {
+          "text": "Bill Gates",
+          "image": null
+        },
+        {
+          "text": "Rupert Murdoch",
+          "image": null
+        }
+      ],
+      "answer": 2,
+      "category": "ROUND 3: Entertainment"
+    },
+    {
+      "q": "The nation was saddened to learn of the death of legendary actor Sir Michael Caine this week. In which film did he say the line \"You're only supposed to blow the b****y doors off?\"",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-14.05.33.png",
+      "options": [
+        {
+          "text": "Dirty Rotten Scoundrels",
+          "image": null
+        },
+        {
+          "text": "Get Carter",
+          "image": null
+        },
+        {
+          "text": "The Italian Job",
+          "image": null
+        }
+      ],
+      "answer": 2,
+      "category": "ROUND 3: Entertainment"
+    },
+    {
+      "q": "What was Kerry Washington's character called in 2012's Django Unchained?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-14.08.17.png",
+      "options": [
+        {
+          "text": "Freya",
+          "image": null
+        },
+        {
+          "text": "Katharina",
+          "image": null
+        },
+        {
+          "text": "Broomhilda",
+          "image": null
+        }
+      ],
+      "answer": 2,
+      "category": "ROUND 3: Entertainment"
+    },
+    {
+      "q": "Alongside revealing each user's annual listening stats, Spotify also unveiled the most streamed albums, songs and artists for the year 2026. Over the next five questions, you'll be tested on some of the year's biggest winners. Who was the most-listened-to artist on the planet this year?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-3-Images-4.png",
+      "options": [
+        {
+          "text": "Bad Bunny",
+          "image": null
+        },
+        {
+          "text": "Taylor Swift",
+          "image": null
+        },
+        {
+          "text": "BTS",
           "image": null
         }
       ],
       "answer": 0,
-      "category": "ROUND 4: Award Winners"
+      "category": "ROUND 4: Spotify Wrapped"
     },
     {
-      "q": "Last year Nnena Kalu won the Turner Prize for artwork. Which UK city is she from?",
-      "image": "https://assets.joe.co.uk/uploads/2026/11/Website-Image-_-Full-Bleed-32.png",
+      "q": "Globally, what was the most streamed song by a US artist this year?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2619243987.jpg",
       "options": [
         {
-          "text": "Bradford",
+          "text": "End of Beginning, Djo (Joe Keery)",
           "image": null
         },
         {
-          "text": "Bristol",
+          "text": "Babydoll, Dominic Fike",
           "image": null
         },
         {
-          "text": "Glasgow",
+          "text": "Mr Brightside, The Killers",
+          "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 4: Spotify Wrapped"
+    },
+    {
+      "q": "In this year's Spotify Wrapped, what virtual object did users have to open to reveal their top five artists?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-46.png",
+      "options": [
+        {
+          "text": "A crisp packet",
+          "image": null
+        },
+        {
+          "text": "A vinyl record sleeve",
+          "image": null
+        },
+        {
+          "text": "A trading card pack",
           "image": null
         }
       ],
       "answer": 2,
-      "category": "ROUND 4: Award Winners"
+      "category": "ROUND 4: Spotify Wrapped"
+    },
+    {
+      "q": "Although Bad Bunny's 'DeBÍ TiRAR MáS FOToS' was the biggest album of the year, which of these albums took home the silver medal?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/AdobeStock_2179678081.jpeg",
+      "options": [
+        {
+          "text": "ARIRANG, BTS",
+          "image": null
+        },
+        {
+          "text": "The Great Divide, Noah Kahan",
+          "image": null
+        },
+        {
+          "text": "You Seem Pretty Sad for a Girl So in Love, Olivia Rodrigo",
+          "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 4: Spotify Wrapped"
+    },
+    {
+      "q": "What was the most listened to audiobook of the year?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/shutterstock_2728749949.jpg",
+      "options": [
+        {
+          "text": "Yesteryear by Caro Claire Burke",
+          "image": null
+        },
+        {
+          "text": "A Court of Thorns and Roses by Sarah J. Maas",
+          "image": null
+        },
+        {
+          "text": "The Fellowship of the Ring by J.R.R. Tolkien",
+          "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 4: Spotify Wrapped"
+    },
+    {
+      "q": "Which Michael Caine movie is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-14.06.13.png",
+      "options": [
+        {
+          "text": "The Dark Knight Rises",
+          "image": null
+        },
+        {
+          "text": "The Dark Knight",
+          "image": null
+        },
+        {
+          "text": "Inception",
+          "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 5: The Movies of Michael Caine"
+    },
+    {
+      "q": "Which Michael Caine movie is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-14.15.19.png",
+      "options": [
+        {
+          "text": "Get Carter",
+          "image": null
+        },
+        {
+          "text": "The Ipcress File",
+          "image": null
+        },
+        {
+          "text": "The Italian Job",
+          "image": null
+        }
+      ],
+      "answer": 1,
+      "category": "ROUND 5: The Movies of Michael Caine"
+    },
+    {
+      "q": "For which of these movies did Michael Caine pick up the second of his Oscar awards?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-14.19.42.png",
+      "options": [
+        {
+          "text": "Harry Brown",
+          "image": null
+        },
+        {
+          "text": "The Cider House Rules",
+          "image": null
+        },
+        {
+          "text": "Alfie",
+          "image": null
+        }
+      ],
+      "answer": 1,
+      "category": "ROUND 5: The Movies of Michael Caine"
+    },
+    {
+      "q": "Which Michael Caine movie is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-14.21.04.png",
+      "options": [
+        {
+          "text": "The Muppet Christmas Carol",
+          "image": null
+        },
+        {
+          "text": "Quills",
+          "image": null
+        },
+        {
+          "text": "Without a Clue",
+          "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 5: The Movies of Michael Caine"
+    },
+    {
+      "q": "This is a still from Michael Caine's last ever on-screen movie role. What was it called?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Screenshot-2026-12-03-at-14.27.19.png",
+      "options": [
+        {
+          "text": "The Great Escaper",
+          "image": null
+        },
+        {
+          "text": "Tenet",
+          "image": null
+        },
+        {
+          "text": "Dunkirk",
+          "image": null
+        }
+      ],
+      "answer": 0,
+      "category": "ROUND 5: The Movies of Michael Caine"
     }
   ]
 }
