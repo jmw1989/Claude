@@ -1,6 +1,106 @@
 {
   "quizzes": [
     {
+      "id": "2026-dec-05",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/05/commandaria-is-a-dessert-wine-from-which-island-the-saturday-quiz",
+      "title": "Commandaria is a dessert wine from which island? The Saturday quiz",
+      "description": "From Jane, Jennifer, Joanna, Julia and June to Hugo Fitch and Slappy, test your knowledge with the Saturday quiz",
+      "image": "https://i.guim.co.uk/img/media/d8d020a5d05bc20b983ac566d68bd0eb52a8e6aa/933_0_4184_3348/master/4184.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1bd20f5d8ffa9a2399d160e854c9a5aa",
+      "publishedAt": "2026-12-05T07:00:21.000Z",
+      "questions": [
+        {
+          "number": 1,
+          "q": "Which sitcom starred Jane, Jennifer, Joanna, Julia and June?",
+          "answer": "Absolutely Fabulous.",
+          "category": null
+        },
+        {
+          "number": 2,
+          "q": "Which area of London inspired the Russian word for a railway station?",
+          "answer": "Vauxhall.",
+          "category": null
+        },
+        {
+          "number": 3,
+          "q": "Top Fuel is a class of which motor sport?",
+          "answer": "Drag racing.",
+          "category": null
+        },
+        {
+          "number": 4,
+          "q": "The Voyager 1 probe reached what milestone distance on 18 November 2026?",
+          "answer": "One light day from Earth (16.09 billion miles).",
+          "category": null
+        },
+        {
+          "number": 5,
+          "q": "Commandaria is a dessert wine from which island?",
+          "answer": "Cyprus.",
+          "category": null
+        },
+        {
+          "number": 6,
+          "q": "Which US institution has the biggest collection of British art outside the UK?",
+          "answer": "Yale University (Yale Center for British Art).",
+          "category": null
+        },
+        {
+          "number": 7,
+          "q": "Which pioneer was born in 1996 at the Roslin Institute?",
+          "answer": "Dolly the sheep.",
+          "category": null
+        },
+        {
+          "number": 8,
+          "q": "Who received £501,000 for winning a single leg of darts in October?",
+          "answer": "Fallon Sherrock (in Netflix’s Beat Luke Littler).",
+          "category": null
+        },
+        {
+          "number": 9,
+          "q": "604 (timber Anglo-Saxon); 1240 (romanesque/gothic); 1697 (baroque)?",
+          "answer": "Consecration dates and architectural styles of various St Paul’s cathedrals.",
+          "category": "What links"
+        },
+        {
+          "number": 10,
+          "q": "Hugo Fitch; Fats; Slappy; Billy?",
+          "answer": "Sinister ventriloquists’ dummies: Dead of Night film; Magic film; RL Stine’s Goosebumps books; Dead Silence film.",
+          "category": "What links"
+        },
+        {
+          "number": 11,
+          "q": "Arch of spectral colours and household spirits; arboreal and dam-building rodents?",
+          "answer": "Youngest sections of guides and scouts: rainbows and brownies; squirrels and beavers.",
+          "category": "What links"
+        },
+        {
+          "number": 12,
+          "q": "1920s Homo erectus fossil; roast duck; theatrical style; toy dog?",
+          "answer": "All named after Peking/Beijing: P Man; P duck; P/B opera; Pekinese.",
+          "category": "What links"
+        },
+        {
+          "number": 13,
+          "q": "Lennon (Epstein); Starr (Epstein); Harrison (McCartney); McCartney (McCartney)?",
+          "answer": "Best man at the first wedding of each of the Beatles: Brian Epstein x2; Paul McCartney; Mike McCartney.",
+          "category": "What links"
+        },
+        {
+          "number": 14,
+          "q": "Night Riviera and Caledonian?",
+          "answer": "Last two overnight sleeper train services in the UK.",
+          "category": "What links"
+        },
+        {
+          "number": 15,
+          "q": "Aosta; Augsburg; Edirne and Kayseri; Orléans; Zaragoza?",
+          "answer": "Cities named after Roman emperors: Augustus, Italy; Augustus, Germany, Hadrian and Caesar, Turkey; Aurelian, France; Caesar Augustus, Spain.",
+          "category": "What links"
+        }
+      ]
+    },
+    {
       "id": "2026-nov-28",
       "url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/troops-returning-from-which-war-helped-introduce-cigarettes-to-britain-the-saturday-quiz",
       "title": "Troops returning from which war helped introduce cigarettes to Britain? The Saturday quiz",
@@ -1401,5 +1501,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T22:52:55.316Z"
+  "updatedAt": "2026-12-05T18:38:51.844Z"
 }
