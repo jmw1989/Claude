@@ -1,0 +1,13 @@
+{
+  "week": 533,
+  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2",
+  "answeredBy": "Claude (from general knowledge, the question pictures and news searches)",
+  "note": "JOE's new quiz pages don't include answers. Keys are question numbers; values are the index of the correct option (0 = A).",
+  "answers": {
+    "1": 0, "2": 1, "3": 2, "4": 0, "5": 1,
+    "6": 2, "7": 3, "8": 0, "9": 0, "10": 2,
+    "11": 1, "12": 0, "13": 1, "14": 2, "15": 0,
+    "16": 3, "17": 0, "18": 1, "19": 2, "20": 0,
+    "21": 2, "22": 0, "23": 1, "24": 3, "25": 0
+  }
+}

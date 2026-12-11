@@ -177,3 +177,28 @@ test('finds links in the /quizzes/ format JOE switched to', () => {
   assert.equal(weekFromUrl('https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2'), 533);
   assert.equal(isUkQuizUrl('https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2'), true);
 });
+
+test("reads JOE's December 2026 quiz pages (data-qb-config)", () => {
+  const cfg = {
+    page: 1, pages: 2, next: 'https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2/2/',
+    questions: [
+      { n: 1, q: 'ROUND 1: General Knowledge - After Mercury, which planet is the next closest to the Sun?', options: ['Venus', 'Mars', 'Uranus', 'Saturn'], image: 'https://assets.joe.co.uk/1.png', round: '' },
+      { n: 2, q: 'Which country is this?', options: ['Angola', 'Namibia', 'Botswana', 'South Africa'], image: 'https://assets.joe.co.uk/2.png', round: '' },
+      { n: 3, q: 'ROUND 2: Pets in TV and Film - In Friends, what was Ross&#039; pet monkey called?', options: ['Marcel', 'Malcolm'], round: '' },
+    ],
+  };
+  const attr = JSON.stringify(cfg).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+  const html = `<html><head><meta property="og:title" content="The JOE Friday Pub Quiz: week 533"></head><body><div data-qb-config="${attr}"></div></body></html>`;
+  const result = parseQuizPage(html, 'https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2/');
+  assert.equal(result.strategy, 'qb-config');
+  assert.equal(result.nextPage, cfg.next);
+  assert.equal(result.questions.length, 3);
+  assert.equal(result.questions[0].q, 'After Mercury, which planet is the next closest to the Sun?');
+  assert.equal(result.questions[0].category, 'ROUND 1: General Knowledge');
+  assert.equal(result.questions[1].category, 'ROUND 1: General Knowledge');
+  assert.equal(result.questions[2].q, "In Friends, what was Ross' pet monkey called?");
+  assert.equal(result.questions[2].category, 'ROUND 2: Pets in TV and Film');
+  assert.deepEqual(result.questions[1].options.map((o) => o.text), ['Angola', 'Namibia', 'Botswana', 'South Africa']);
+  assert.equal(result.questions[1].answer, null);
+  assert.equal(result.questions[1].n, 2);
+});

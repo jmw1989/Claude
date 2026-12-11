@@ -112,8 +112,43 @@ async function main() {
       }
     }
   }
+  // JOE's new quiz pages split the questions over several pages.
+  for (let next = parsed.nextPage, n = 0; next && n < 5; n++) {
+    console.log(`Fetching the next page of questions: ${next}`);
+    try {
+      const page = await get(next);
+      const more = parseQuizPage(page.html, next);
+      parsed.questions.push(...more.questions);
+      next = more.nextPage;
+    } catch (err) {
+      console.warn(`::warning::Couldn't read ${next}: ${err.message}`);
+      parsed.questions = [];
+      break;
+    }
+  }
+  // A round can carry on from one page to the next.
+  let round = null;
+  for (const q of parsed.questions) {
+    if (q.category) round = q.category;
+    else if (round) q.category = round;
+  }
   const week = target.week ?? weekFromUrl(finalUrl) ?? weekFromUrl(parsed.title);
-  const ok = parsed.questions.length > 0;
+
+  // JOE's new pages don't include the answers (its server marks each tap), so they're
+  // supplied in data/joe/answers/week-<n>.json as { "answers": { "<question number>": <option index> } }.
+  const answerFile = await readJson(join(DATA_DIR, 'answers', `week-${week}.json`), null);
+  if (answerFile?.answers) {
+    parsed.questions.forEach((q, i) => {
+      const a = answerFile.answers[q.n ?? i + 1];
+      if (q.answer == null && Number.isInteger(a) && a >= 0 && a < q.options.length) q.answer = a;
+    });
+    console.log(`Added answers from answers/week-${week}.json`);
+  }
+  const unanswered = parsed.questions.filter((q) => !Number.isInteger(q.answer)).length;
+  if (parsed.questions.length && unanswered) {
+    console.warn(`::warning::Week ${week}: ${unanswered} of ${parsed.questions.length} questions have no answer yet. Add them to data/joe/answers/week-${week}.json.`);
+  }
+  const ok = parsed.questions.length > 0 && unanswered === 0;
 
   const quiz = {
     source: 'JOE',
@@ -124,13 +159,14 @@ async function main() {
     image: parsed.image,
     publishedAt: parsed.publishedAt,
     fetchedAt: new Date().toISOString(),
-    status: ok ? 'ok' : 'link-only',
+    status: ok ? 'ok' : parsed.questions.length ? 'needs-answers' : 'link-only',
+    ...(answerFile?.answeredBy ? { answersFrom: answerFile.answeredBy } : {}),
     parser: parsed.strategy,
     fetchedVia: via,
     questions: parsed.questions,
   };
 
-  if (!ok) {
+  if (!parsed.questions.length) {
     // Keep the page so the parser can be fixed; the app still links to JOE.
     await mkdir(DEBUG_DIR, { recursive: true });
     for (const [name, page, pageVia] of debugPages) {
@@ -139,7 +175,7 @@ async function main() {
     }
     console.warn(`::warning::Found week ${week} but could not read its questions. The app will link to the quiz on JOE instead.`);
   } else {
-    console.log(`Parsed ${quiz.questions.length} questions using the ${parsed.strategy} strategy.`);
+    console.log(`Parsed ${quiz.questions.length} questions using the ${parsed.strategy} strategy (${quiz.status}).`);
   }
 
   const file = `week-${week}.json`;

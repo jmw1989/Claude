@@ -367,6 +367,38 @@ function questionsFromWpvq($, html) {
   return out;
 }
 
+// JOE's December 2026 quiz pages keep the questions in a JSON attribute (data-qb-config) and
+// split them over several pages (config.next). Answers are not in the page: JOE's server marks
+// each tap, so these questions come back with answer: null.
+export function qbConfig($) {
+  const raw = $('[data-qb-config]').first().attr('data-qb-config');
+  if (!raw) return null;
+  try {
+    return JSON.parse(raw);
+  } catch {
+    return null;
+  }
+}
+
+function questionsFromQbConfig(cfg) {
+  let round = null;
+  return (cfg?.questions || []).map((q) => {
+    let text = decodeEntities(String(q.q || '')).trim();
+    // "ROUND 2: Pets in TV and Film - In Brooklyn 99, …" → category + question
+    const m = /^(ROUND\s*\d+\s*:[^-–]*?)\s+[-–]\s+(.+)$/i.exec(text);
+    if (m) [round, text] = [m[1].trim(), m[2].trim()];
+    else if (q.round) round = String(q.round).trim();
+    return {
+      n: Number(q.n),
+      q: text,
+      image: q.image || null,
+      options: (q.options || []).map((o) => ({ text: decodeEntities(typeof o === 'string' ? o : textOf(o)).trim(), image: null })),
+      answer: null,
+      round,
+    };
+  });
+}
+
 export function parseQuizPage(html, url = '') {
   const $ = cheerio.load(html);
   const title = ($('meta[property="og:title"]').attr('content') || $('title').text() || '').trim();
@@ -377,7 +409,9 @@ export function parseQuizPage(html, url = '') {
   const image = $('meta[property="og:image"]').attr('content') || null;
   const description = ($('meta[property="og:description"]').attr('content') || $('meta[name="description"]').attr('content') || '').trim();
 
+  const cfg = qbConfig($);
   const strategies = [
+    ['qb-config', () => questionsFromQbConfig(cfg)],
     ['wpvq', () => questionsFromWpvq($, html)],
     ['embedded-json', () => jsonCandidates($).flatMap((c) => collectQuestions(c))],
     ['html', () => questionsFromHtml($)],
@@ -406,10 +440,11 @@ export function parseQuizPage(html, url = '') {
     image: absolutise(q.image),
     options: q.options.map((o) => ({ text: o.text, image: absolutise(o.image) })),
     answer: q.answer,
+    ...(q.n ? { n: q.n } : {}),
     ...(q.round ? { category: q.round } : {}),
   }));
 
-  return { title, description, image, publishedAt: published, strategy, questions };
+  return { title, description, image, publishedAt: published, strategy, questions, nextPage: strategy === 'qb-config' ? cfg.next || null : null };
 }
 
 function dedupe(list) {
