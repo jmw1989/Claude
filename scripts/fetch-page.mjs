@@ -18,7 +18,8 @@ export const ROUTES = [
   ['direct', (url) => url],
   ['allorigins', (url) => `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`],
   ['codetabs', (url) => `https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}`],
-  ['jina', (url) => `https://r.jina.ai/${url}`, { 'X-Return-Format': 'html' }],
+  // X-No-Cache: jina otherwise serves its cached copy, which can be days old.
+  ['jina', (url) => `https://r.jina.ai/${url}`, { 'X-Return-Format': 'html', 'X-No-Cache': 'true' }],
   ['wayback', (url) => `https://web.archive.org/web/2id_/${url}`],
 ];
 

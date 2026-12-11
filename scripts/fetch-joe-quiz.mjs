@@ -48,12 +48,12 @@ async function findLatest() {
     try {
       const { html, finalUrl, via } = await get(page, { routes: liveRoutes });
       consider(findWeeklyQuizLinks(html, finalUrl), `${page} (via ${via})`);
-      if (best && page.includes('/quiz')) return best; // the quiz hub is authoritative
     } catch (err) {
       console.warn(err.message);
     }
   }
 
+  // Search engines too: a copy of JOE's pages can be out of date, so the newest week found anywhere wins.
   for (const search of SEARCHES) {
     try {
       const html = (await fetchText(search)).replace(/%2F/gi, '/').replace(/%3A/gi, ':');
