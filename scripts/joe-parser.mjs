@@ -424,7 +424,8 @@ function dedupe(list) {
 
 // Finds links to weekly quizzes on a listing page, newest week first.
 export function findWeeklyQuizLinks(html, baseUrl) {
-  const re = /(?:https?:\/\/(?:www\.)?joe\.(?:co\.uk|ie))?\/quiz\/the-joe-friday-pub-quiz-week-(\d+)(?:-\d+)?\/?/gi;
+  // JOE moved quizzes from /quiz/…-week-532-557376 to /quizzes/…-week-533-2 in December 2026.
+  const re = /(?:https?:\/\/(?:www\.)?joe\.(?:co\.uk|ie))?\/quiz(?:zes)?\/the-joe-friday-pub-quiz-week-(\d+)(?:-\d+)?\/?/gi;
   const byWeek = new Map();
   for (const m of html.matchAll(re)) {
     const week = Number(m[1]);

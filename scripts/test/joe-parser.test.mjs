@@ -165,3 +165,15 @@ test('isUkQuizUrl tells the UK site from the Irish one', () => {
   assert.equal(isUkQuizUrl('https://www.joe.ie/quiz/the-joe-friday-pub-quiz-week-530-889920'), false);
   assert.equal(isUkQuizUrl('not a url'), false);
 });
+
+test('finds links in the /quizzes/ format JOE switched to', () => {
+  const html = `
+    <a href="/quizzes/the-joe-friday-pub-quiz-week-533-2">533</a>
+    <a href="https://www.joe.co.uk/quiz/the-joe-friday-pub-quiz-week-532-557376">532</a>`;
+  const links = findWeeklyQuizLinks(html, 'https://www.joe.co.uk/quizzes');
+  assert.equal(links[0].week, 533);
+  assert.equal(links[0].url, 'https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2');
+  assert.equal(links[1].week, 532);
+  assert.equal(weekFromUrl('https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2'), 533);
+  assert.equal(isUkQuizUrl('https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-533-2'), true);
+});

@@ -15,6 +15,7 @@ const DEBUG_DIR = join(HERE, 'debug');
 
 // Only the UK site (joe.co.uk) is used: joe.ie runs a different, Irish version of the quiz.
 const LISTING_PAGES = [
+  'https://www.joe.co.uk/quizzes',
   'https://www.joe.co.uk/quiz',
   'https://www.joe.co.uk/',
 ];
