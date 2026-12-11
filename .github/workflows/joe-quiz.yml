@@ -33,7 +33,11 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
+      # Check out the branch as it is now, not as it was when this run was queued:
+      # a run that waited behind another one would otherwise miss that run's commit.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
@@ -95,7 +99,16 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Update Friday quizzes"
-            git push
+            # If something else pushed while this ran, replay this commit on top of it
+            # (keeping this run's quiz data on any clash) and try again.
+            for attempt in 1 2 3 4 5; do
+              if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+              echo "Push rejected (attempt $attempt); pulling the newer commits and retrying."
+              sleep $((attempt * 5))
+              git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || { git rebase --abort; exit 1; }
+            done
+            echo "::error::Could not push the quizzes after 5 attempts."
+            exit 1
           fi
 
       - name: Report a failed fetch
