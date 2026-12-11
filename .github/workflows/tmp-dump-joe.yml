@@ -1,0 +1,14 @@
+name: Dump JOE quiz page (temporary)
+on:
+  push:
+    branches: [claude/modest-wozniak-gv6o5t]
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - working-directory: scripts
+        run: npm install --no-audit --no-fund && node tmp/dump-joe.mjs
