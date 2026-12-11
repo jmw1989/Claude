@@ -267,7 +267,9 @@ function renderJoe() {
       ${
         playable
           ? `<button class="primary-btn" data-play-week="${latest.week}">${done ? 'Play again' : `Play ${latest.questions.length} questions`}</button>`
-          : `<p class="hint">We couldn't import this week's questions into the app, but you can play it on JOE.</p>`
+          : latest.status === 'needs-answers'
+            ? `<p class="hint">This week's answers haven't been added yet, so for now you can play it on JOE.</p>`
+            : `<p class="hint">We couldn't import this week's questions into the app, but you can play it on JOE.</p>`
       }
       <a class="secondary-btn full" href="${escapeAttr(latest.url)}" target="_blank" rel="noopener">Open on JOE ↗</a>`;
   }

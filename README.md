@@ -27,13 +27,16 @@ To get this week's quizzes right away instead of waiting for Friday, go to **Act
 
 `.github/workflows/joe-quiz.yml` runs on Thursday evening, three times on Friday, on Saturday morning and on Monday (UTC), because publishing times vary. Each run:
 
-1. Finds the newest "The JOE Friday Pub Quiz: week N" link on joe.co.uk / joe.ie.
-2. Downloads the page and pulls out the questions, answer options, correct answers and any pictures (`scripts/joe-parser.mjs`).
-3. Saves it to `data/joe/week-N.json` and updates `data/joe/index.json` and `latest.json`, then commits.
+1. Finds the newest "The JOE Friday Pub Quiz: week N" link on joe.co.uk (the UK version).
+2. Downloads the page (and its second page) and pulls out the questions, answer options and any pictures (`scripts/joe-parser.mjs`).
+3. Adds the correct answers from `data/joe/answers/week-N.json` (see below).
+4. Saves it to `data/joe/week-N.json` and updates `data/joe/index.json` and `latest.json`, then commits.
+
+**Answers:** since December 2026 JOE's quiz pages don't include the correct answers (JOE's server marks each tap). A new week is saved as `needs-answers` and the app links to JOE until `data/joe/answers/week-N.json` is added. In a Claude Code session on this repo, ask for "this week's JOE answers" or run `/joe-answers` (`.claude/skills/joe-answers/SKILL.md`). Claude works out the answers, saves the file and re-runs the fetch so the quiz becomes playable in the app.
 
 Runs after the week is saved do nothing, so the extra schedules are harmless.
 
-If JOE changes its page layout and the questions can't be read, the app still shows the new week with an **Open on JOE** button. The page is attached to the workflow run (artifact `joe-debug-pages`) so the parser can be updated. You can also import a specific quiz with **Run workflow** and paste its URL into the `url` box.
+If JOE changes its page layout and the questions can't be read, the app still shows the new week with an **Open on JOE** button. The page is attached to the workflow run (artifact `joe-debug-pages`), and an outline of it is printed in the run's log, so the parser can be updated. You can also import a specific quiz with **Run workflow** and paste its URL into the `url` box.
 
 The JOE quiz belongs to JOE (joe.co.uk / joe.ie). This app is intended for personal use; every imported quiz links back to the original.
 
