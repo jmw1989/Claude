@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T01:20:05.077Z",
+  "updatedAt": "2026-12-11T09:51:13.311Z",
   "quizzes": [
+    {
+      "id": "c6174ywj1dxyo",
+      "url": "https://www.bbc.co.uk/news/articles/c6174ywj1dxyo",
+      "title": "BBC News weekly quiz: How much did Diana's 'revenge dress' sell for at auction?",
+      "description": "How much attention did you pay to what happened in the world over the past seven days?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7192/live/10d9f450-f4c5-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-10T18:53:13.447Z"
+    },
     {
       "id": "cmwy48g38gvdo",
       "url": "https://www.bbc.co.uk/news/articles/cmwy48g38gvdo",
@@ -164,15 +172,6 @@
       "description": "How much attention did you pay to what happened in the world over the past seven days?",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c41/live/fa8cbc60-8c22-11f1-b2ab-0dd01740f9f6.jpg",
       "publishedAt": "2026-07-30T17:32:18.949Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "cd694p30gx5o",
-      "url": "https://www.bbc.co.uk/news/articles/cd694p30gx5o",
-      "title": "BBC News quiz of the week: What creepy-crawly cuisine could land a Michelin-starred restaurateur in jail?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cfdd/live/da6f0690-86c3-11f1-8c61-e72dd81a46e3.jpg",
-      "publishedAt": "2026-07-23T18:46:40.523Z",
       "hasRiddle": true
     }
   ]

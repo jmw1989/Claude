@@ -1,6 +1,12 @@
 {
   "quizzes": [
     {
+      "quizId": "1318",
+      "title": "The QuizQuizQuiz Friday Quiz, 11th December 2026",
+      "file": "quiz-1318.json",
+      "count": 5
+    },
+    {
       "quizId": "1316",
       "title": "The QuizQuizQuiz Friday Quiz, 4th December 2026",
       "file": "quiz-1316.json",
@@ -55,5 +61,5 @@
       "count": 5
     }
   ],
-  "updatedAt": "2026-12-04T15:28:59.307Z"
+  "updatedAt": "2026-12-11T09:50:52.082Z"
 }
