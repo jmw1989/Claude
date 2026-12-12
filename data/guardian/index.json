@@ -1,6 +1,106 @@
 {
   "quizzes": [
     {
+      "id": "2026-dec-12",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/what-links-merchandise-7x-and-11-herbs-and-spices-the-saturday-quiz",
+      "title": "What links Merchandise 7X and 11 herbs and spices? The Saturday quiz",
+      "description": "From the Mexican ‘tradition’ inspired by a Bond film to Château de Bagatelle and Longchamp Racecourse, test your knowledge with the Saturday quiz",
+      "image": "https://i.guim.co.uk/img/media/7558567e158d36ff3684200372ee9cc0ac69c636/676_0_6327_5062/master/6327.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3e4cbae91775b6d891d4a2dacbbc6b0e",
+      "publishedAt": "2026-12-12T07:00:31.000Z",
+      "questions": [
+        {
+          "number": 1,
+          "q": "What was described in the Guardian as “the most damaging pop-cultural force in recent British history”?",
+          "answer": "Oasis.",
+          "category": null
+        },
+        {
+          "number": 2,
+          "q": "On what form of transport is the new world record speed 94.34mph?",
+          "answer": "Skateboard.",
+          "category": null
+        },
+        {
+          "number": 3,
+          "q": "What question was posed in a 1988 essay by Gayatri Spivak?",
+          "answer": "Can the Subaltern Speak?",
+          "category": null
+        },
+        {
+          "number": 4,
+          "q": "What name is shared by male and female England footballers?",
+          "answer": "Alex Scott.",
+          "category": null
+        },
+        {
+          "number": 5,
+          "q": "Which impressionist artist was born in what is now the US Virgin Islands?",
+          "answer": "Camille Pissarro.",
+          "category": null
+        },
+        {
+          "number": 6,
+          "q": "Which Mexican “tradition” was inspired by a James Bond film?",
+          "answer": "Day of the Dead parade in Mexico City (from Spectre).",
+          "category": null
+        },
+        {
+          "number": 7,
+          "q": "What type of footwear is named after a tough Mediterranean grass?",
+          "answer": "Espadrilles (from esparto grass).",
+          "category": null
+        },
+        {
+          "number": 8,
+          "q": "Which sport combines 8km of running and 8 gym exercises?",
+          "answer": "Hyrox.",
+          "category": null
+        },
+        {
+          "number": 9,
+          "q": "Saul Bellow; Alice Munro; Anne Carson?",
+          "answer": "Canadian (or Canadian-born) writers to win the Nobel prize in Literature.",
+          "category": "What links"
+        },
+        {
+          "number": 10,
+          "q": "Poirot’s partner; Shearer’s England partner; Wiseman’s partner?",
+          "answer": "Seaside towns: (Captain) Hastings; (Teddy) Sheringham; (Eric) Morecambe.",
+          "category": "What links"
+        },
+        {
+          "number": 11,
+          "q": "Merchandise 7X; 11 herbs and spices; 32 flavours; 23 flavours?",
+          "answer": "Secret ingredients/recipes: Coca-Cola; KFC; Irn-Bru; Dr Pepper.",
+          "category": "What links"
+        },
+        {
+          "number": 12,
+          "q": "Château de Bagatelle; Longchamp Racecourse; Louis Vuitton Foundation museum; Roland-Garros stadium?",
+          "answer": "In the Bois de Boulogne, Paris.",
+          "category": "What links"
+        },
+        {
+          "number": 13,
+          "q": "Louisa Merrifield, 1953; Styllou Christofi, 1954; Ruth Ellis, 1955?",
+          "answer": "Last three women to be executed in Britain.",
+          "category": "What links"
+        },
+        {
+          "number": 14,
+          "q": "National; Conservative; Herenigde Nasionale; Progressive Federal?",
+          "answer": "Apartheid-era political parties in South Africa.",
+          "category": "What links"
+        },
+        {
+          "number": 15,
+          "q": "Louder frogs; more baseball home runs; more hybrids; more rats; days getting longer?",
+          "answer": "Unusual consequences of climate crisis.",
+          "category": "What links"
+        }
+      ]
+    },
+    {
       "id": "2026-dec-05",
       "url": "https://www.theguardian.com/lifeandstyle/2026/dec/05/commandaria-is-a-dessert-wine-from-which-island-the-saturday-quiz",
       "title": "Commandaria is a dessert wine from which island? The Saturday quiz",
@@ -1501,5 +1601,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T03:59:04.531Z"
+  "updatedAt": "2026-12-12T07:58:11.803Z"
 }
