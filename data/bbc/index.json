@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T09:32:35.954Z",
+  "updatedAt": "2026-12-17T23:00:58.957Z",
   "quizzes": [
+    {
+      "id": "c9e8553ee4zdo",
+      "url": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo",
+      "title": "BBC News weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
+      "description": "How much attention did you pay to what happened in the world over the past seven days?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6e8/live/0c7b41c0-fa2e-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-17T18:27:05.137Z"
+    },
     {
       "id": "c6174ywj1dxyo",
       "url": "https://www.bbc.co.uk/news/articles/c6174ywj1dxyo",
@@ -163,15 +171,6 @@
       "description": "How much attention did you pay to what happened in the world over the past seven days?",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8243/live/919838e0-91b0-11f1-a7ab-8b30adf0800a.jpg",
       "publishedAt": "2026-08-06T18:35:54.971Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "cn4nlp7qjjlo",
-      "url": "https://www.bbc.co.uk/news/articles/cn4nlp7qjjlo",
-      "title": "Weekly quiz: Why was a French teenager fined for licking a straw?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c41/live/fa8cbc60-8c22-11f1-b2ab-0dd01740f9f6.jpg",
-      "publishedAt": "2026-07-30T17:32:18.949Z",
       "hasRiddle": true
     }
   ]
