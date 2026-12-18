@@ -384,9 +384,11 @@ function questionsFromQbConfig(cfg) {
   let round = null;
   return (cfg?.questions || []).map((q) => {
     let text = decodeEntities(String(q.q || '')).trim();
-    // "ROUND 2: Pets in TV and Film - In Brooklyn 99, …" → category + question
-    const m = /^(ROUND\s*\d+\s*:[^-–]*?)\s+[-–]\s+(.+)$/i.exec(text);
-    if (m) [round, text] = [m[1].trim(), m[2].trim()];
+    // "ROUND 2: Pets in TV and Film - In Brooklyn 99, …" (or "—") → category + question;
+    // "ROUND 1: Easter Island is part of …" (no round name) → "ROUND 1" + question
+    const named = /^(ROUND\s*\d+\s*:[^-–—]*?)\s+[-–—]\s+(.+)$/i.exec(text);
+    const bare = !named && /^(ROUND\s*\d+)\s*:\s*(.+)$/i.exec(text);
+    if (named || bare) [round, text] = [(named || bare)[1].trim(), (named || bare)[2].trim()];
     else if (q.round) round = String(q.round).trim();
     return {
       n: Number(q.n),

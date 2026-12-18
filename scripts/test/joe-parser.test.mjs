@@ -202,3 +202,25 @@ test("reads JOE's December 2026 quiz pages (data-qb-config)", () => {
   assert.equal(result.questions[1].answer, null);
   assert.equal(result.questions[1].n, 2);
 });
+
+test('splits JOE round headings with an em dash or no round name', () => {
+  const cfg = {
+    questions: [
+      { n: 1, q: 'ROUND 1: Easter Island (Rapa Nui) is part of what country?', options: ['Chile', 'Australia', 'Peru'] },
+      { n: 2, q: 'Which organ in the human body produces insulin?', options: ['Liver', 'Gall Bladder', 'Pancreas'] },
+      { n: 16, q: 'ROUND 4: World Leaders — Which country&#039;s president appears below?', options: ['Mexico', 'Colombia', 'Italy'] },
+      { n: 17, q: 'Who won the 2010–11 title - and how?', options: ['A', 'B', 'C'] },
+    ],
+  };
+  const attr = JSON.stringify(cfg).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+  const result = parseQuizPage(`<div data-qb-config="${attr}"></div>`, 'https://www.joe.co.uk/quizzes/x/');
+  assert.deepEqual(
+    result.questions.map((q) => [q.category, q.q]),
+    [
+      ['ROUND 1', 'Easter Island (Rapa Nui) is part of what country?'],
+      ['ROUND 1', 'Which organ in the human body produces insulin?'],
+      ['ROUND 4: World Leaders', "Which country's president appears below?"],
+      ['ROUND 4: World Leaders', 'Who won the 2010–11 title - and how?'],
+    ],
+  );
+});
