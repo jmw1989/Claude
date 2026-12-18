@@ -1,6 +1,15 @@
 {
   "quizzes": [
     {
+      "week": 534,
+      "title": "The JOE Friday Pub Quiz: week 534",
+      "file": "week-534.json",
+      "status": "needs-answers",
+      "count": 25,
+      "publishedAt": null,
+      "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-534"
+    },
+    {
       "week": 533,
       "title": "The JOE Friday Pub Quiz: week 533",
       "file": "week-533.json",
@@ -37,5 +46,5 @@
       "url": "https://www.joe.co.uk/quiz/the-joe-friday-pub-quiz-week-530-555967"
     }
   ],
-  "updatedAt": "2026-12-11T19:51:24.399Z"
+  "updatedAt": "2026-12-18T08:30:23.778Z"
 }

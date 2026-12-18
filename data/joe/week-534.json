@@ -1,0 +1,519 @@
+{
+  "source": "JOE",
+  "week": 534,
+  "title": "The JOE Friday Pub Quiz: week 534",
+  "description": "Welcome to the latest edition of the JOE Friday Pub Quiz! As we wade ever deeper into December, we've once again resisted the temptation to make this week's…",
+  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-534",
+  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-2-Images-2026-12-16T111505.610.png",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-18T08:30:23.778Z",
+  "status": "needs-answers",
+  "parser": "qb-config",
+  "fetchedVia": "jina",
+  "questions": [
+    {
+      "q": "ROUND 1: Easter Island (Rapa Nui) is part of what country?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T113111.724.png",
+      "options": [
+        {
+          "text": "Chile",
+          "image": null
+        },
+        {
+          "text": "Australia",
+          "image": null
+        },
+        {
+          "text": "Peru",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 1
+    },
+    {
+      "q": "Which organ in the human body produces insulin?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T111032.127.png",
+      "options": [
+        {
+          "text": "Liver",
+          "image": null
+        },
+        {
+          "text": "Gall Bladder",
+          "image": null
+        },
+        {
+          "text": "Pancreas",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 2
+    },
+    {
+      "q": "Ahead of this week's G20 meeting in Miami, who did Andy Burnham say he would \"call out?\"",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T112133.155.png",
+      "options": [
+        {
+          "text": "Vladimir Putin",
+          "image": null
+        },
+        {
+          "text": "Javier Milei",
+          "image": null
+        },
+        {
+          "text": "Donald Trump",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 3
+    },
+    {
+      "q": "The peel from which citrus fruit is used to make an Old Fashioned cocktail?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T112730.096.png",
+      "options": [
+        {
+          "text": "Lemon",
+          "image": null
+        },
+        {
+          "text": "Orange",
+          "image": null
+        },
+        {
+          "text": "Lime",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 4
+    },
+    {
+      "q": "After the Caspian Sea (which is technically also a lake) what is the largest lake on the planet?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T112101.430.png",
+      "options": [
+        {
+          "text": "Lake Victoria, East Africa",
+          "image": null
+        },
+        {
+          "text": "Lake Michigan, USA",
+          "image": null
+        },
+        {
+          "text": "Lake Superior, North America",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 5
+    },
+    {
+      "q": "This is Marvel star Elizabeth Olsen, alongside her sister and fellow actor Ashley. So, which of the two is Elizabeth?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-21.png",
+      "options": [
+        {
+          "text": "A",
+          "image": null
+        },
+        {
+          "text": "B",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 6,
+      "category": "ROUND 2: Celebrity Siblings"
+    },
+    {
+      "q": "During the 2010s, twin brothers Fábio and Rafael Pereira da Silva both played for the same Man United team. Identify Fabio.",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/NEWS-STORY-2-35.png",
+      "options": [
+        {
+          "text": "A",
+          "image": null
+        },
+        {
+          "text": "B",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 7,
+      "category": "ROUND 2: Celebrity Siblings"
+    },
+    {
+      "q": "These are the three Skarsgård brothers, all of whom are well known actors. Which of the three is Succession and True Blood star Alexander Skarsgård?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-14T140627.774.png",
+      "options": [
+        {
+          "text": "A",
+          "image": null
+        },
+        {
+          "text": "B",
+          "image": null
+        },
+        {
+          "text": "C",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 8,
+      "category": "ROUND 2: Celebrity Siblings"
+    },
+    {
+      "q": "Next, we have Spanish acting sisters Penélope and Mónica Cruz. Which of the two is 'Vanilla Sky' and 'Pirates of the Caribbean' star Penelope?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-59.png",
+      "options": [
+        {
+          "text": "A",
+          "image": null
+        },
+        {
+          "text": "B",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 9,
+      "category": "ROUND 2: Celebrity Siblings"
+    },
+    {
+      "q": "Finally, it's acting sisters Elle and Dakota Fanning! Which of the two is 'A Complete Unknown' and 'Hunger Games' star Elle?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-60.png",
+      "options": [
+        {
+          "text": "A",
+          "image": null
+        },
+        {
+          "text": "B",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 10,
+      "category": "ROUND 2: Celebrity Siblings"
+    },
+    {
+      "q": "Before Harry Kane, who was the last men's footballer to win Sports Personality of the Year?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-53.png",
+      "options": [
+        {
+          "text": "Ryan Giggs",
+          "image": null
+        },
+        {
+          "text": "Gareth Bale",
+          "image": null
+        },
+        {
+          "text": "Michael Owen",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 11,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Which heavyweight title belt did Anthony Joshua win by defeating Tyson Fury?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-22.png",
+      "options": [
+        {
+          "text": "IBF",
+          "image": null
+        },
+        {
+          "text": "WBC",
+          "image": null
+        },
+        {
+          "text": "WBA \"super\"",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 12,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Who holds the record for winning the PDC Darts World Championship on the most occasions?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T144431.351.png",
+      "options": [
+        {
+          "text": "Eric Bristow",
+          "image": null
+        },
+        {
+          "text": "Phil Taylor",
+          "image": null
+        },
+        {
+          "text": "Michael van Gerwen",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 13,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "What was the last Premier League club Thomas Frank managed before joining Crystal Palace last month?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T144939.101.png",
+      "options": [
+        {
+          "text": "Brentford",
+          "image": null
+        },
+        {
+          "text": "Brighton",
+          "image": null
+        },
+        {
+          "text": "Spurs",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 14,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Which Gallagher Prem side has New Zealand star Beauden Barrett just signed for?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T150734.980.png",
+      "options": [
+        {
+          "text": "Bristol Bears",
+          "image": null
+        },
+        {
+          "text": "Bath Rugby",
+          "image": null
+        },
+        {
+          "text": "Northampton Saints",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 15,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "ROUND 4: World Leaders — Which country's president appears below?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T151009.529.png",
+      "options": [
+        {
+          "text": "Mexico",
+          "image": null
+        },
+        {
+          "text": "Colombia",
+          "image": null
+        },
+        {
+          "text": "Italy",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 16,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Which country's political leader appears below?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T152253.919.png",
+      "options": [
+        {
+          "text": "Denmark",
+          "image": null
+        },
+        {
+          "text": "Canada",
+          "image": null
+        },
+        {
+          "text": "Australia",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 17,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Which country's president appears below?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T155240.712.png",
+      "options": [
+        {
+          "text": "Nigeria",
+          "image": null
+        },
+        {
+          "text": "Kenya",
+          "image": null
+        },
+        {
+          "text": "South Africa",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 18,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Of which country is this man the leader?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T155820.318.png",
+      "options": [
+        {
+          "text": "India",
+          "image": null
+        },
+        {
+          "text": "Brazil",
+          "image": null
+        },
+        {
+          "text": "Indonesia",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 19,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Which country's president appears below?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-55.png",
+      "options": [
+        {
+          "text": "Portugal",
+          "image": null
+        },
+        {
+          "text": "Spain",
+          "image": null
+        },
+        {
+          "text": "Argentina",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 20,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "ROUND 5: Entertainment — Which of the following characters has appeared in more Marvel movies?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-3-Images-5.png",
+      "options": [
+        {
+          "text": "Nick Fury",
+          "image": null
+        },
+        {
+          "text": "Captain America",
+          "image": null
+        },
+        {
+          "text": "Iron Man",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 21,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "What song did Anthony Joshua walk out to before his fight against Tyson Fury?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-57.png",
+      "options": [
+        {
+          "text": "Shut Up, Stormzy",
+          "image": null
+        },
+        {
+          "text": "\"The Godfather\" theme, Nico Rota",
+          "image": null
+        },
+        {
+          "text": "Wonderwall, Oasis",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 22,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "What is this Peep Show character called?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-56.png",
+      "options": [
+        {
+          "text": "Superhans",
+          "image": null
+        },
+        {
+          "text": "Mog",
+          "image": null
+        },
+        {
+          "text": "Gog",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 23,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "Which music superstar appears in the latest instalment in the \"Meet the Parents\" franchise, Focker In-Law?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-58.png",
+      "options": [
+        {
+          "text": "Sabrina Carpenter",
+          "image": null
+        },
+        {
+          "text": "Taylor Swift",
+          "image": null
+        },
+        {
+          "text": "Ariana Grande",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 24,
+      "category": "ROUND 3: Sport"
+    },
+    {
+      "q": "At the end of the latest Wallace & Gromit film, Gromit outsmarts the villainous Feathers McGraw by replacing the priceless diamond he attempts to steal with which vegetable?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-24.png",
+      "options": [
+        {
+          "text": "A Carrot",
+          "image": null
+        },
+        {
+          "text": "A Turnip",
+          "image": null
+        },
+        {
+          "text": "A Courgette",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 25,
+      "category": "ROUND 3: Sport"
+    }
+  ]
+}

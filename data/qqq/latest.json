@@ -1,13 +1,13 @@
 {
   "source": "QuizQuizQuiz",
   "url": "https://quizquizquiz.com/friday/",
-  "fetchedAt": "2026-12-11T09:50:52.082Z",
+  "fetchedAt": "2026-12-18T08:30:34.882Z",
   "fetchedVia": "jina",
-  "title": "The QuizQuizQuiz Friday Quiz, 11th December 2026",
-  "quizId": "1318",
+  "title": "The QuizQuizQuiz Friday Quiz, 18th December 2026",
+  "quizId": "1321",
   "submitUrl": "https://quizquizquiz.com/friday/submit",
   "hidden": {
-    "quiz_id": "1318",
+    "quiz_id": "1321",
     "email": "",
     "key": "",
     "time-taken": "0"
@@ -15,7 +15,7 @@
   "questions": [
     {
       "number": 1,
-      "q": "In the UK, on which day each week is the new Top 40 Singles Chart announced?",
+      "q": "In which Charles Dickens novella would you find the characters Martha, Bob and Tiny Tim Cratchit?",
       "image": null,
       "fields": [
         {
@@ -26,7 +26,7 @@
     },
     {
       "number": 2,
-      "q": "What name links a series of cliffs in East Sussex with a stop on the Victoria Line in London?",
+      "q": "In a 2005 film, Mentmore Towers in Buckinghamshire was used as the location for Wayne Manor - in 2026, an infestation of which animal led to the local council threatening the owner with losing it?",
       "image": null,
       "fields": [
         {
@@ -37,7 +37,7 @@
     },
     {
       "number": 3,
-      "q": "Which sea of the Mediterranean is thought to be named after the father of the mythical hero Theseus?",
+      "q": "The year Alexandra Burke's 'Hallelujah' was Christmas Number 1 in the UK, what song, by which artist, was Number 2?",
       "image": null,
       "fields": [
         {
@@ -48,7 +48,7 @@
     },
     {
       "number": 4,
-      "q": "In the summer of 2026, what nickname was given to Saltburn CC 2nd XI cricketer Brian Devine in light of a cheating scandal in which he was implicated?",
+      "q": "What classic 1906 novel begins with the three title characters' father, who works at the Foreign Office, being falsely arrested for spying?",
       "image": null,
       "fields": [
         {
@@ -59,28 +59,28 @@
     },
     {
       "number": 5,
-      "q": "Adjusted for inflation, name five of the ten most popular films ever at the US box office. So, this is, basically, how many tickets they sold, rather than how much money they've made by modern standards, so, don't necessarily be thinking about recent films.",
+      "q": "Give the code names of the five beaches used for the Normandy Landings on 6th June 1944.",
       "image": null,
       "fields": [
         {
           "name": "answer-5-0",
-          "label": "Box office film 1"
+          "label": "Normandy beach 1"
         },
         {
           "name": "answer-5-1",
-          "label": "Box office film 2"
+          "label": "Normandy beach 2"
         },
         {
           "name": "answer-5-2",
-          "label": "Box office film 3"
+          "label": "Normandy beach 3"
         },
         {
           "name": "answer-5-3",
-          "label": "Box office film 4"
+          "label": "Normandy beach 4"
         },
         {
           "name": "answer-5-4",
-          "label": "Box office film 5"
+          "label": "Normandy beach 5"
         }
       ]
     }

@@ -1,0 +1,88 @@
+{
+  "source": "QuizQuizQuiz",
+  "url": "https://quizquizquiz.com/friday/",
+  "fetchedAt": "2026-12-18T08:30:34.882Z",
+  "fetchedVia": "jina",
+  "title": "The QuizQuizQuiz Friday Quiz, 18th December 2026",
+  "quizId": "1321",
+  "submitUrl": "https://quizquizquiz.com/friday/submit",
+  "hidden": {
+    "quiz_id": "1321",
+    "email": "",
+    "key": "",
+    "time-taken": "0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "q": "In which Charles Dickens novella would you find the characters Martha, Bob and Tiny Tim Cratchit?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-1-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "q": "In a 2005 film, Mentmore Towers in Buckinghamshire was used as the location for Wayne Manor - in 2026, an infestation of which animal led to the local council threatening the owner with losing it?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-2-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "q": "The year Alexandra Burke's 'Hallelujah' was Christmas Number 1 in the UK, what song, by which artist, was Number 2?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-3-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "q": "What classic 1906 novel begins with the three title characters' father, who works at the Foreign Office, being falsely arrested for spying?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-4-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "q": "Give the code names of the five beaches used for the Normandy Landings on 6th June 1944.",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-5-0",
+          "label": "Normandy beach 1"
+        },
+        {
+          "name": "answer-5-1",
+          "label": "Normandy beach 2"
+        },
+        {
+          "name": "answer-5-2",
+          "label": "Normandy beach 3"
+        },
+        {
+          "name": "answer-5-3",
+          "label": "Normandy beach 4"
+        },
+        {
+          "name": "answer-5-4",
+          "label": "Normandy beach 5"
+        }
+      ]
+    }
+  ]
+}
