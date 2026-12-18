@@ -15,11 +15,26 @@ Never get the answers from JOE's own marking API (`wp-json/jdp/v1/quiz/...`), by
 guesses as a fake player, or by getting round JOE's Cloudflare protection. Work the answers out
 from general knowledge, the question pictures and web searches.
 
-## Branches
+## Setup (any Claude Code session)
 
-- Live branch (GitHub Pages and the workflow run from it): `claude/mobile-quiz-app-joe-friday-pm9gaa`.
-- The user has agreed that commits for this task are pushed to the live branch.
-- Use `gh api` (REST) for GitHub. Repo: `jmw1989/Claude`.
+This skill works from any Claude Code session, with or without the quiz repo attached.
+
+- **Repo:** `jmw1989/Claude`. Check whether it's already checked out in the session, for example
+  as the working directory or a folder whose `data/joe/index.json` exists. If it isn't, attach it
+  with the `add_repo` tool (owner `jmw1989`, repo `Claude`, access `push`). Then clone it as that
+  tool's result says, into the working directory or the scratchpad, and do everything below in
+  that clone.
+- **Live branch:** `claude/mobile-quiz-app-joe-friday-pm9gaa`. It's the repo's default branch,
+  and GitHub Pages and the weekly workflow run from it. Fetch it and work on top of it.
+- **Pushing:** the user has agreed that commits for this task are pushed to the live branch. If
+  the session also has its own development branch for this repo, push there too.
+- **GitHub API:** use `gh api` (REST).
+- **Pictures:** the question pictures are on `assets.joe.co.uk`. The user's "Claude quiz app"
+  cloud environment allows that host. If a download is refused by the network proxy, call
+  `get_environment` and switch to that environment with `switch_environment`, as its
+  `saved_for_session_repositories` list suggests. If that isn't possible, ask the user to start
+  the session in the "Claude quiz app" environment. Don't answer picture questions without
+  seeing the picture.
 
 ## Steps
 
