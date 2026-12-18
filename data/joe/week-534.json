@@ -6,13 +6,14 @@
   "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-534",
   "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-2-Images-2026-12-16T111505.610.png",
   "publishedAt": null,
-  "fetchedAt": "2026-12-18T08:30:23.778Z",
-  "status": "needs-answers",
+  "fetchedAt": "2026-12-18T08:33:45.054Z",
+  "status": "ok",
+  "answersFrom": "Claude (from general knowledge, the question pictures and news searches)",
   "parser": "qb-config",
   "fetchedVia": "jina",
   "questions": [
     {
-      "q": "ROUND 1: Easter Island (Rapa Nui) is part of what country?",
+      "q": "Easter Island (Rapa Nui) is part of what country?",
       "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T113111.724.png",
       "options": [
         {
@@ -28,8 +29,9 @@
           "image": null
         }
       ],
-      "answer": null,
-      "n": 1
+      "answer": 0,
+      "n": 1,
+      "category": "ROUND 1"
     },
     {
       "q": "Which organ in the human body produces insulin?",
@@ -48,8 +50,9 @@
           "image": null
         }
       ],
-      "answer": null,
-      "n": 2
+      "answer": 2,
+      "n": 2,
+      "category": "ROUND 1"
     },
     {
       "q": "Ahead of this week's G20 meeting in Miami, who did Andy Burnham say he would \"call out?\"",
@@ -68,8 +71,9 @@
           "image": null
         }
       ],
-      "answer": null,
-      "n": 3
+      "answer": 0,
+      "n": 3,
+      "category": "ROUND 1"
     },
     {
       "q": "The peel from which citrus fruit is used to make an Old Fashioned cocktail?",
@@ -88,8 +92,9 @@
           "image": null
         }
       ],
-      "answer": null,
-      "n": 4
+      "answer": 1,
+      "n": 4,
+      "category": "ROUND 1"
     },
     {
       "q": "After the Caspian Sea (which is technically also a lake) what is the largest lake on the planet?",
@@ -108,8 +113,9 @@
           "image": null
         }
       ],
-      "answer": null,
-      "n": 5
+      "answer": 2,
+      "n": 5,
+      "category": "ROUND 1"
     },
     {
       "q": "This is Marvel star Elizabeth Olsen, alongside her sister and fellow actor Ashley. So, which of the two is Elizabeth?",
@@ -124,7 +130,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 1,
       "n": 6,
       "category": "ROUND 2: Celebrity Siblings"
     },
@@ -141,7 +147,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 0,
       "n": 7,
       "category": "ROUND 2: Celebrity Siblings"
     },
@@ -162,7 +168,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 8,
       "category": "ROUND 2: Celebrity Siblings"
     },
@@ -179,7 +185,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 1,
       "n": 9,
       "category": "ROUND 2: Celebrity Siblings"
     },
@@ -196,7 +202,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 1,
       "n": 10,
       "category": "ROUND 2: Celebrity Siblings"
     },
@@ -217,7 +223,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 0,
       "n": 11,
       "category": "ROUND 3: Sport"
     },
@@ -238,7 +244,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 12,
       "category": "ROUND 3: Sport"
     },
@@ -259,7 +265,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 1,
       "n": 13,
       "category": "ROUND 3: Sport"
     },
@@ -280,7 +286,7 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 14,
       "category": "ROUND 3: Sport"
     },
@@ -301,12 +307,12 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 0,
       "n": 15,
       "category": "ROUND 3: Sport"
     },
     {
-      "q": "ROUND 4: World Leaders — Which country's president appears below?",
+      "q": "Which country's president appears below?",
       "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T151009.529.png",
       "options": [
         {
@@ -322,9 +328,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 0,
       "n": 16,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 4: World Leaders"
     },
     {
       "q": "Which country's political leader appears below?",
@@ -343,9 +349,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 1,
       "n": 17,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 4: World Leaders"
     },
     {
       "q": "Which country's president appears below?",
@@ -364,9 +370,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 18,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 4: World Leaders"
     },
     {
       "q": "Of which country is this man the leader?",
@@ -385,9 +391,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 0,
       "n": 19,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 4: World Leaders"
     },
     {
       "q": "Which country's president appears below?",
@@ -406,12 +412,12 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 20,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 4: World Leaders"
     },
     {
-      "q": "ROUND 5: Entertainment — Which of the following characters has appeared in more Marvel movies?",
+      "q": "Which of the following characters has appeared in more Marvel movies?",
       "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-3-Images-5.png",
       "options": [
         {
@@ -427,9 +433,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 0,
       "n": 21,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 5: Entertainment"
     },
     {
       "q": "What song did Anthony Joshua walk out to before his fight against Tyson Fury?",
@@ -448,9 +454,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 22,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 5: Entertainment"
     },
     {
       "q": "What is this Peep Show character called?",
@@ -469,9 +475,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 23,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 5: Entertainment"
     },
     {
       "q": "Which music superstar appears in the latest instalment in the \"Meet the Parents\" franchise, Focker In-Law?",
@@ -490,9 +496,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 2,
       "n": 24,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 5: Entertainment"
     },
     {
       "q": "At the end of the latest Wallace & Gromit film, Gromit outsmarts the villainous Feathers McGraw by replacing the priceless diamond he attempts to steal with which vegetable?",
@@ -511,9 +517,9 @@
           "image": null
         }
       ],
-      "answer": null,
+      "answer": 1,
       "n": 25,
-      "category": "ROUND 3: Sport"
+      "category": "ROUND 5: Entertainment"
     }
   ]
 }

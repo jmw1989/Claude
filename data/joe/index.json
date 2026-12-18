@@ -4,7 +4,7 @@
       "week": 534,
       "title": "The JOE Friday Pub Quiz: week 534",
       "file": "week-534.json",
-      "status": "needs-answers",
+      "status": "ok",
       "count": 25,
       "publishedAt": null,
       "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-534"
@@ -46,5 +46,5 @@
       "url": "https://www.joe.co.uk/quiz/the-joe-friday-pub-quiz-week-530-555967"
     }
   ],
-  "updatedAt": "2026-12-18T08:30:23.778Z"
+  "updatedAt": "2026-12-18T08:33:45.054Z"
 }
