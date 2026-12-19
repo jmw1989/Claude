@@ -1,6 +1,106 @@
 {
   "quizzes": [
     {
+      "id": "2026-dec-19",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/what-links-pretoria-juba-and-seoul-the-saturday-quiz",
+      "title": "What links Pretoria, Juba and Seoul? The Saturday quiz",
+      "description": "From Ben-Hur (91.6%) and Titanic (78.5%) to the ‘owner of Russia’ from the 1897 census, test your knowledge with the Saturday quiz",
+      "image": "https://i.guim.co.uk/img/media/391d265d108427b1e2a101d130212be484408248/602_0_4325_3461/master/4325.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f086eb37d5b43cebff9b57e2caca84d",
+      "publishedAt": "2026-12-19T07:00:30.000Z",
+      "questions": [
+        {
+          "number": 1,
+          "q": "In the census of 1897, who put his occupation as “owner of Russia”?",
+          "answer": "Tsar Nicholas II.",
+          "category": null
+        },
+        {
+          "number": 2,
+          "q": "Which African country is named after a lake and an island?",
+          "answer": "Tanzania (Lake Tanganyika and Zanzibar).",
+          "category": null
+        },
+        {
+          "number": 3,
+          "q": "Which aptly named philosopher wrote Sense and Sensibilia?",
+          "answer": "JL Austin.",
+          "category": null
+        },
+        {
+          "number": 4,
+          "q": "What runs from 9H to 9B?",
+          "answer": "Pencils (standard grades).",
+          "category": null
+        },
+        {
+          "number": 5,
+          "q": "What was originally a booby prize for maths at Cambridge?",
+          "answer": "Wooden spoon.",
+          "category": null
+        },
+        {
+          "number": 6,
+          "q": "Which party leader takes their tea with evaporated milk and four sugars?",
+          "answer": "Kemi Badenoch.",
+          "category": null
+        },
+        {
+          "number": 7,
+          "q": "Which endurance race is known as the MDS?",
+          "answer": "Marathon des Sables.",
+          "category": null
+        },
+        {
+          "number": 8,
+          "q": "Which area of Kingston, Jamaica, was the birthplace of reggae?",
+          "answer": "Trench Town.",
+          "category": null
+        },
+        {
+          "number": 9,
+          "q": "Scotland Forever! by Lady Elizabeth Butler; Hougoumont by Robert Gibb; Prussian Attack at Plancenoit by Adolph Northen?",
+          "answer": "Paintings depicting events of the Battle of Waterloo.",
+          "category": "What links"
+        },
+        {
+          "number": 10,
+          "q": "Hydra; Planarian flatworm; Turritopsis dohrnii jellyfish?",
+          "answer": "Creatures that are considered biologically “immortal”.",
+          "category": "What links"
+        },
+        {
+          "number": 11,
+          "q": "Ben-Hur (91.6%); Titanic (78.5%); The Lord of the Rings: The Return of the King (100%)?",
+          "answer": "Films that won eleven Oscars (% of wins from nominations).",
+          "category": "What links"
+        },
+        {
+          "number": 12,
+          "q": "Juba; Pretoria; Seoul?",
+          "answer": "Capitals of South countries: South Sudan; South Africa; South Korea.",
+          "category": "What links"
+        },
+        {
+          "number": 13,
+          "q": "Kent chalk pit dweller; pseudonymous driver; Times Radio host?",
+          "answer": "Stigs: Stig of the Dump (Clive King book); The Stig (on Top Gear); Stig Abell.",
+          "category": "What links"
+        },
+        {
+          "number": 14,
+          "q": "Coenraad van Houten; Joseph Fry; Rodolphe Lindt?",
+          "answer": "Chocolate/cocoa pioneers.",
+          "category": "What links"
+        },
+        {
+          "number": 15,
+          "q": "Davis and Higgins, snooker; Hill and Rosberg, F1; Khan, squash?",
+          "answer": "World champions with shared surnames: Joe, Fred & Steve and Alex & John; Phil, Graham & Damon and Keke & Nico; Jahangir & Jansher.",
+          "category": "What links"
+        }
+      ]
+    },
+    {
       "id": "2026-dec-12",
       "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/what-links-merchandise-7x-and-11-herbs-and-spices-the-saturday-quiz",
       "title": "What links Merchandise 7X and 11 herbs and spices? The Saturday quiz",
@@ -1601,5 +1701,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T20:14:02.907Z"
+  "updatedAt": "2026-12-19T15:22:48.219Z"
 }
