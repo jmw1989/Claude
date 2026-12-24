@@ -1,0 +1,540 @@
+{
+  "source": "JOE",
+  "week": 535,
+  "title": "The JOE Friday Pub Quiz: week 535",
+  "description": "MERRY QUIZMASSSS   Welcome to the 535th JOE Friday Pub Quiz, which happens to be my very first Christmas quiz, since taking over as Chief Quiz Creator last…",
+  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-535",
+  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-2-Images-2026-12-23T170159.091.png",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-24T23:43:07.904Z",
+  "status": "needs-answers",
+  "parser": "qb-config",
+  "fetchedVia": "jina",
+  "questions": [
+    {
+      "q": "Every year, the Christmas tree installed in London's Trafalgar Square is a gift from which country?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-65.png",
+      "options": [
+        {
+          "text": "The USA",
+          "image": null
+        },
+        {
+          "text": "Germany",
+          "image": null
+        },
+        {
+          "text": "Norway",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 1,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Lapland is a region within which country?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-69.png",
+      "options": [
+        {
+          "text": "Finland",
+          "image": null
+        },
+        {
+          "text": "Canada",
+          "image": null
+        },
+        {
+          "text": "Estonia",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 2,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Which US president is known for famously trying to ban Christmas trees from the White House?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-68.png",
+      "options": [
+        {
+          "text": "Abraham Lincoln",
+          "image": null
+        },
+        {
+          "text": "Theodore Roosevelt",
+          "image": null
+        },
+        {
+          "text": "John F. Kennedy",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 3,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "If you count every gift given throughout The Twelve Days of Christmas, how many presents would you receive altogether?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-70.png",
+      "options": [
+        {
+          "text": "364",
+          "image": null
+        },
+        {
+          "text": "288",
+          "image": null
+        },
+        {
+          "text": "78",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 4,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Where in the world is the greeting \"Mele Kalikimaka\" used at Christmas time?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-71.png",
+      "options": [
+        {
+          "text": "Australia",
+          "image": null
+        },
+        {
+          "text": "Madagascar",
+          "image": null
+        },
+        {
+          "text": "Hawaii",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 5,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Last year, for one of the first times in history there was just one Premier League game on Boxing Day. Where was it held?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-92.png",
+      "options": [
+        {
+          "text": "St James' Park, Newcastle",
+          "image": null
+        },
+        {
+          "text": "Old Trafford, Manchester",
+          "image": null
+        },
+        {
+          "text": "Stamford Bridge, London",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 6,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "The hit film Cool Runnings follows Jamaica's unlikely Olympic journey in which winter sport?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-76.png",
+      "options": [
+        {
+          "text": "Skeleton",
+          "image": null
+        },
+        {
+          "text": "Cross-country skiing",
+          "image": null
+        },
+        {
+          "text": "Bobsleigh",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 7,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "In what year did this legendary set of Boxing Day fixtures take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-67.png",
+      "options": [
+        {
+          "text": "1999",
+          "image": null
+        },
+        {
+          "text": "2006",
+          "image": null
+        },
+        {
+          "text": "1963",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 8,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "When was the last time a team was bottom of the Premier League on Christmas Day and still went on to survive relegation?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-72.png",
+      "options": [
+        {
+          "text": "Wolves, 2022-23",
+          "image": null
+        },
+        {
+          "text": "Southampton, 2024-25",
+          "image": null
+        },
+        {
+          "text": "Fulham, 2018-19",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 9,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "Where were this year's Winter Olympics held?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/GettyImages-2259741107-4.jpg",
+      "options": [
+        {
+          "text": "France",
+          "image": null
+        },
+        {
+          "text": "Italy",
+          "image": null
+        },
+        {
+          "text": "Canada",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 10,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "In Love Actually, which song does Hugh Grant famously dance to as he makes his way down the stairs?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-77.png",
+      "options": [
+        {
+          "text": "Dancing Queen by ABBA",
+          "image": null
+        },
+        {
+          "text": "Step Into Christmas by Elton John",
+          "image": null
+        },
+        {
+          "text": "Jump (For My Love)\" by The Pointer Sisters",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 11,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "What is the name of the snowy town at the centre of 'How the Grinch Stole Christmas?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-78.png",
+      "options": [
+        {
+          "text": "Whoville",
+          "image": null
+        },
+        {
+          "text": "Whotown",
+          "image": null
+        },
+        {
+          "text": "Tinseltown",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 12,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "In Home Alone, what nickname do burglars Harry and Marv give themselves?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-79-vnvjta.png",
+      "options": [
+        {
+          "text": "The Flying Bandits",
+          "image": null
+        },
+        {
+          "text": "The Holiday Bandits",
+          "image": null
+        },
+        {
+          "text": "The Wet Bandits",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 13,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "In Elf, what job does Buddy's biological father Walter have?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-80.png",
+      "options": [
+        {
+          "text": "Accountant",
+          "image": null
+        },
+        {
+          "text": "Children's book publisher",
+          "image": null
+        },
+        {
+          "text": "Advertising executive",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 14,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "What is the name of James Stewart's main character role in the Christmas classic It's a Wonderful Life?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-81.png",
+      "options": [
+        {
+          "text": "Harry Bailey",
+          "image": null
+        },
+        {
+          "text": "Martin Bailey",
+          "image": null
+        },
+        {
+          "text": "George Bailey",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 15,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-82.png",
+      "options": [
+        {
+          "text": "Tallinn, Estonia",
+          "image": null
+        },
+        {
+          "text": "Stockholm, Sweden",
+          "image": null
+        },
+        {
+          "text": "Riga, Latvia",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 16,
+      "category": "ROUND 4: Wintry Cities"
+    },
+    {
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-29.png",
+      "options": [
+        {
+          "text": "Toronto, Canada",
+          "image": null
+        },
+        {
+          "text": "New York, USA",
+          "image": null
+        },
+        {
+          "text": "London, UK",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 17,
+      "category": "ROUND 4: Wintry Cities"
+    },
+    {
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-83.png",
+      "options": [
+        {
+          "text": "Krakow, Poland",
+          "image": null
+        },
+        {
+          "text": "Reykjavík, Iceland",
+          "image": null
+        },
+        {
+          "text": "Warsaw, Poland",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 18,
+      "category": "ROUND 4: Wintry Cities"
+    },
+    {
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-84.png",
+      "options": [
+        {
+          "text": "Cologne, Germany",
+          "image": null
+        },
+        {
+          "text": "York, UK",
+          "image": null
+        },
+        {
+          "text": "Paris, France",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 19,
+      "category": "ROUND 4: Wintry Cities"
+    },
+    {
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-85.png",
+      "options": [
+        {
+          "text": "Rome, Italy",
+          "image": null
+        },
+        {
+          "text": "Florence, Italy",
+          "image": null
+        },
+        {
+          "text": "Pisa, Italy",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 20,
+      "category": "ROUND 4: Wintry Cities"
+    },
+    {
+      "q": "Which musician has been No. 1 at Christmas most often in the UK?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-87.png",
+      "options": [
+        {
+          "text": "Mariah Carey",
+          "image": null
+        },
+        {
+          "text": "George Michael",
+          "image": null
+        },
+        {
+          "text": "Paul McCartney",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 21,
+      "category": "ROUND 5: Entertainment"
+    },
+    {
+      "q": "What is the highest grossing Christmas movie of all time?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-88.png",
+      "options": [
+        {
+          "text": "The Grinch",
+          "image": null
+        },
+        {
+          "text": "Miracle on 34th Street",
+          "image": null
+        },
+        {
+          "text": "Home Alone 2: Lost in New York",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 22,
+      "category": "ROUND 5: Entertainment"
+    },
+    {
+      "q": "What festive tune made history as the first English-language song to be performed in space?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-86.png",
+      "options": [
+        {
+          "text": "Santa Claus Is Comin' to Town",
+          "image": null
+        },
+        {
+          "text": "Rudolph, the Red-Nosed Reindeer",
+          "image": null
+        },
+        {
+          "text": "Jingle Bells",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 23,
+      "category": "ROUND 5: Entertainment"
+    },
+    {
+      "q": "Titled \"The Christmas Invasion\", in what year did this iconic Doctor Who Christmas special first air?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-89.png",
+      "options": [
+        {
+          "text": "2008",
+          "image": null
+        },
+        {
+          "text": "2005",
+          "image": null
+        },
+        {
+          "text": "2009",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 24,
+      "category": "ROUND 5: Entertainment"
+    },
+    {
+      "q": "Over the course of \"A Christmas Carol\" how many ghosts appear before Ebenezer Scrooge?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-90.png",
+      "options": [
+        {
+          "text": "4",
+          "image": null
+        },
+        {
+          "text": "2",
+          "image": null
+        },
+        {
+          "text": "3",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 25,
+      "category": "ROUND 5: Entertainment"
+    }
+  ]
+}

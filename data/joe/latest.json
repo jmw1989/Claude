@@ -1,343 +1,43 @@
 {
   "source": "JOE",
-  "week": 534,
-  "title": "The JOE Friday Pub Quiz: week 534",
-  "description": "Welcome to the latest edition of the JOE Friday Pub Quiz! As we wade ever deeper into December, we've once again resisted the temptation to make this week's…",
-  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-534",
-  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-2-Images-2026-12-16T111505.610.png",
+  "week": 535,
+  "title": "The JOE Friday Pub Quiz: week 535",
+  "description": "MERRY QUIZMASSSS   Welcome to the 535th JOE Friday Pub Quiz, which happens to be my very first Christmas quiz, since taking over as Chief Quiz Creator last…",
+  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-535",
+  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-2-Images-2026-12-23T170159.091.png",
   "publishedAt": null,
-  "fetchedAt": "2026-12-18T08:33:45.054Z",
-  "status": "ok",
-  "answersFrom": "Claude (from general knowledge, the question pictures and news searches)",
+  "fetchedAt": "2026-12-24T23:43:07.904Z",
+  "status": "needs-answers",
   "parser": "qb-config",
   "fetchedVia": "jina",
   "questions": [
     {
-      "q": "Easter Island (Rapa Nui) is part of what country?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T113111.724.png",
+      "q": "Every year, the Christmas tree installed in London's Trafalgar Square is a gift from which country?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-65.png",
       "options": [
         {
-          "text": "Chile",
+          "text": "The USA",
           "image": null
         },
         {
-          "text": "Australia",
+          "text": "Germany",
           "image": null
         },
         {
-          "text": "Peru",
+          "text": "Norway",
           "image": null
         }
       ],
-      "answer": 0,
+      "answer": null,
       "n": 1,
-      "category": "ROUND 1"
+      "category": "ROUND 1: General Knowledge"
     },
     {
-      "q": "Which organ in the human body produces insulin?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T111032.127.png",
+      "q": "Lapland is a region within which country?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-69.png",
       "options": [
         {
-          "text": "Liver",
-          "image": null
-        },
-        {
-          "text": "Gall Bladder",
-          "image": null
-        },
-        {
-          "text": "Pancreas",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "n": 2,
-      "category": "ROUND 1"
-    },
-    {
-      "q": "Ahead of this week's G20 meeting in Miami, who did Andy Burnham say he would \"call out?\"",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T112133.155.png",
-      "options": [
-        {
-          "text": "Vladimir Putin",
-          "image": null
-        },
-        {
-          "text": "Javier Milei",
-          "image": null
-        },
-        {
-          "text": "Donald Trump",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "n": 3,
-      "category": "ROUND 1"
-    },
-    {
-      "q": "The peel from which citrus fruit is used to make an Old Fashioned cocktail?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T112730.096.png",
-      "options": [
-        {
-          "text": "Lemon",
-          "image": null
-        },
-        {
-          "text": "Orange",
-          "image": null
-        },
-        {
-          "text": "Lime",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "n": 4,
-      "category": "ROUND 1"
-    },
-    {
-      "q": "After the Caspian Sea (which is technically also a lake) what is the largest lake on the planet?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T112101.430.png",
-      "options": [
-        {
-          "text": "Lake Victoria, East Africa",
-          "image": null
-        },
-        {
-          "text": "Lake Michigan, USA",
-          "image": null
-        },
-        {
-          "text": "Lake Superior, North America",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "n": 5,
-      "category": "ROUND 1"
-    },
-    {
-      "q": "This is Marvel star Elizabeth Olsen, alongside her sister and fellow actor Ashley. So, which of the two is Elizabeth?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-21.png",
-      "options": [
-        {
-          "text": "A",
-          "image": null
-        },
-        {
-          "text": "B",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "n": 6,
-      "category": "ROUND 2: Celebrity Siblings"
-    },
-    {
-      "q": "During the 2010s, twin brothers Fábio and Rafael Pereira da Silva both played for the same Man United team. Identify Fabio.",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/NEWS-STORY-2-35.png",
-      "options": [
-        {
-          "text": "A",
-          "image": null
-        },
-        {
-          "text": "B",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "n": 7,
-      "category": "ROUND 2: Celebrity Siblings"
-    },
-    {
-      "q": "These are the three Skarsgård brothers, all of whom are well known actors. Which of the three is Succession and True Blood star Alexander Skarsgård?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-14T140627.774.png",
-      "options": [
-        {
-          "text": "A",
-          "image": null
-        },
-        {
-          "text": "B",
-          "image": null
-        },
-        {
-          "text": "C",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "n": 8,
-      "category": "ROUND 2: Celebrity Siblings"
-    },
-    {
-      "q": "Next, we have Spanish acting sisters Penélope and Mónica Cruz. Which of the two is 'Vanilla Sky' and 'Pirates of the Caribbean' star Penelope?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-59.png",
-      "options": [
-        {
-          "text": "A",
-          "image": null
-        },
-        {
-          "text": "B",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "n": 9,
-      "category": "ROUND 2: Celebrity Siblings"
-    },
-    {
-      "q": "Finally, it's acting sisters Elle and Dakota Fanning! Which of the two is 'A Complete Unknown' and 'Hunger Games' star Elle?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-60.png",
-      "options": [
-        {
-          "text": "A",
-          "image": null
-        },
-        {
-          "text": "B",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "n": 10,
-      "category": "ROUND 2: Celebrity Siblings"
-    },
-    {
-      "q": "Before Harry Kane, who was the last men's footballer to win Sports Personality of the Year?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-53.png",
-      "options": [
-        {
-          "text": "Ryan Giggs",
-          "image": null
-        },
-        {
-          "text": "Gareth Bale",
-          "image": null
-        },
-        {
-          "text": "Michael Owen",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "n": 11,
-      "category": "ROUND 3: Sport"
-    },
-    {
-      "q": "Which heavyweight title belt did Anthony Joshua win by defeating Tyson Fury?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-22.png",
-      "options": [
-        {
-          "text": "IBF",
-          "image": null
-        },
-        {
-          "text": "WBC",
-          "image": null
-        },
-        {
-          "text": "WBA \"super\"",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "n": 12,
-      "category": "ROUND 3: Sport"
-    },
-    {
-      "q": "Who holds the record for winning the PDC Darts World Championship on the most occasions?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T144431.351.png",
-      "options": [
-        {
-          "text": "Eric Bristow",
-          "image": null
-        },
-        {
-          "text": "Phil Taylor",
-          "image": null
-        },
-        {
-          "text": "Michael van Gerwen",
-          "image": null
-        }
-      ],
-      "answer": 1,
-      "n": 13,
-      "category": "ROUND 3: Sport"
-    },
-    {
-      "q": "What was the last Premier League club Thomas Frank managed before joining Crystal Palace last month?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T144939.101.png",
-      "options": [
-        {
-          "text": "Brentford",
-          "image": null
-        },
-        {
-          "text": "Brighton",
-          "image": null
-        },
-        {
-          "text": "Spurs",
-          "image": null
-        }
-      ],
-      "answer": 2,
-      "n": 14,
-      "category": "ROUND 3: Sport"
-    },
-    {
-      "q": "Which Gallagher Prem side has New Zealand star Beauden Barrett just signed for?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T150734.980.png",
-      "options": [
-        {
-          "text": "Bristol Bears",
-          "image": null
-        },
-        {
-          "text": "Bath Rugby",
-          "image": null
-        },
-        {
-          "text": "Northampton Saints",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "n": 15,
-      "category": "ROUND 3: Sport"
-    },
-    {
-      "q": "Which country's president appears below?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T151009.529.png",
-      "options": [
-        {
-          "text": "Mexico",
-          "image": null
-        },
-        {
-          "text": "Colombia",
-          "image": null
-        },
-        {
-          "text": "Italy",
-          "image": null
-        }
-      ],
-      "answer": 0,
-      "n": 16,
-      "category": "ROUND 4: World Leaders"
-    },
-    {
-      "q": "Which country's political leader appears below?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T152253.919.png",
-      "options": [
-        {
-          "text": "Denmark",
+          "text": "Finland",
           "image": null
         },
         {
@@ -345,179 +45,494 @@
           "image": null
         },
         {
+          "text": "Estonia",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 2,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Which US president is known for famously trying to ban Christmas trees from the White House?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-68.png",
+      "options": [
+        {
+          "text": "Abraham Lincoln",
+          "image": null
+        },
+        {
+          "text": "Theodore Roosevelt",
+          "image": null
+        },
+        {
+          "text": "John F. Kennedy",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 3,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "If you count every gift given throughout The Twelve Days of Christmas, how many presents would you receive altogether?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-70.png",
+      "options": [
+        {
+          "text": "364",
+          "image": null
+        },
+        {
+          "text": "288",
+          "image": null
+        },
+        {
+          "text": "78",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 4,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Where in the world is the greeting \"Mele Kalikimaka\" used at Christmas time?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-71.png",
+      "options": [
+        {
           "text": "Australia",
           "image": null
+        },
+        {
+          "text": "Madagascar",
+          "image": null
+        },
+        {
+          "text": "Hawaii",
+          "image": null
         }
       ],
-      "answer": 1,
+      "answer": null,
+      "n": 5,
+      "category": "ROUND 1: General Knowledge"
+    },
+    {
+      "q": "Last year, for one of the first times in history there was just one Premier League game on Boxing Day. Where was it held?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-92.png",
+      "options": [
+        {
+          "text": "St James' Park, Newcastle",
+          "image": null
+        },
+        {
+          "text": "Old Trafford, Manchester",
+          "image": null
+        },
+        {
+          "text": "Stamford Bridge, London",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 6,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "The hit film Cool Runnings follows Jamaica's unlikely Olympic journey in which winter sport?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-76.png",
+      "options": [
+        {
+          "text": "Skeleton",
+          "image": null
+        },
+        {
+          "text": "Cross-country skiing",
+          "image": null
+        },
+        {
+          "text": "Bobsleigh",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 7,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "In what year did this legendary set of Boxing Day fixtures take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-67.png",
+      "options": [
+        {
+          "text": "1999",
+          "image": null
+        },
+        {
+          "text": "2006",
+          "image": null
+        },
+        {
+          "text": "1963",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 8,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "When was the last time a team was bottom of the Premier League on Christmas Day and still went on to survive relegation?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-72.png",
+      "options": [
+        {
+          "text": "Wolves, 2022-23",
+          "image": null
+        },
+        {
+          "text": "Southampton, 2024-25",
+          "image": null
+        },
+        {
+          "text": "Fulham, 2018-19",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 9,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "Where were this year's Winter Olympics held?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/GettyImages-2259741107-4.jpg",
+      "options": [
+        {
+          "text": "France",
+          "image": null
+        },
+        {
+          "text": "Italy",
+          "image": null
+        },
+        {
+          "text": "Canada",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 10,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "In Love Actually, which song does Hugh Grant famously dance to as he makes his way down the stairs?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-77.png",
+      "options": [
+        {
+          "text": "Dancing Queen by ABBA",
+          "image": null
+        },
+        {
+          "text": "Step Into Christmas by Elton John",
+          "image": null
+        },
+        {
+          "text": "Jump (For My Love)\" by The Pointer Sisters",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 11,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "What is the name of the snowy town at the centre of 'How the Grinch Stole Christmas?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-78.png",
+      "options": [
+        {
+          "text": "Whoville",
+          "image": null
+        },
+        {
+          "text": "Whotown",
+          "image": null
+        },
+        {
+          "text": "Tinseltown",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 12,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "In Home Alone, what nickname do burglars Harry and Marv give themselves?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-79-vnvjta.png",
+      "options": [
+        {
+          "text": "The Flying Bandits",
+          "image": null
+        },
+        {
+          "text": "The Holiday Bandits",
+          "image": null
+        },
+        {
+          "text": "The Wet Bandits",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 13,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "In Elf, what job does Buddy's biological father Walter have?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-80.png",
+      "options": [
+        {
+          "text": "Accountant",
+          "image": null
+        },
+        {
+          "text": "Children's book publisher",
+          "image": null
+        },
+        {
+          "text": "Advertising executive",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 14,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "What is the name of James Stewart's main character role in the Christmas classic It's a Wonderful Life?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-81.png",
+      "options": [
+        {
+          "text": "Harry Bailey",
+          "image": null
+        },
+        {
+          "text": "Martin Bailey",
+          "image": null
+        },
+        {
+          "text": "George Bailey",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 15,
+      "category": "ROUND 3: Christmas Movies"
+    },
+    {
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-82.png",
+      "options": [
+        {
+          "text": "Tallinn, Estonia",
+          "image": null
+        },
+        {
+          "text": "Stockholm, Sweden",
+          "image": null
+        },
+        {
+          "text": "Riga, Latvia",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 16,
+      "category": "ROUND 4: Wintry Cities"
+    },
+    {
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-29.png",
+      "options": [
+        {
+          "text": "Toronto, Canada",
+          "image": null
+        },
+        {
+          "text": "New York, USA",
+          "image": null
+        },
+        {
+          "text": "London, UK",
+          "image": null
+        }
+      ],
+      "answer": null,
       "n": 17,
-      "category": "ROUND 4: World Leaders"
+      "category": "ROUND 4: Wintry Cities"
     },
     {
-      "q": "Which country's president appears below?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T155240.712.png",
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-83.png",
       "options": [
         {
-          "text": "Nigeria",
+          "text": "Krakow, Poland",
           "image": null
         },
         {
-          "text": "Kenya",
+          "text": "Reykjavík, Iceland",
           "image": null
         },
         {
-          "text": "South Africa",
+          "text": "Warsaw, Poland",
           "image": null
         }
       ],
-      "answer": 2,
+      "answer": null,
       "n": 18,
-      "category": "ROUND 4: World Leaders"
+      "category": "ROUND 4: Wintry Cities"
     },
     {
-      "q": "Of which country is this man the leader?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/thumbnail-2026-12-15T155820.318.png",
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-84.png",
       "options": [
         {
-          "text": "India",
+          "text": "Cologne, Germany",
           "image": null
         },
         {
-          "text": "Brazil",
+          "text": "York, UK",
           "image": null
         },
         {
-          "text": "Indonesia",
+          "text": "Paris, France",
           "image": null
         }
       ],
-      "answer": 0,
+      "answer": null,
       "n": 19,
-      "category": "ROUND 4: World Leaders"
+      "category": "ROUND 4: Wintry Cities"
     },
     {
-      "q": "Which country's president appears below?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-55.png",
+      "q": "What city is this?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-85.png",
       "options": [
         {
-          "text": "Portugal",
+          "text": "Rome, Italy",
           "image": null
         },
         {
-          "text": "Spain",
+          "text": "Florence, Italy",
           "image": null
         },
         {
-          "text": "Argentina",
+          "text": "Pisa, Italy",
           "image": null
         }
       ],
-      "answer": 2,
+      "answer": null,
       "n": 20,
-      "category": "ROUND 4: World Leaders"
+      "category": "ROUND 4: Wintry Cities"
     },
     {
-      "q": "Which of the following characters has appeared in more Marvel movies?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-3-Images-5.png",
+      "q": "Which musician has been No. 1 at Christmas most often in the UK?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-87.png",
       "options": [
         {
-          "text": "Nick Fury",
+          "text": "Mariah Carey",
           "image": null
         },
         {
-          "text": "Captain America",
+          "text": "George Michael",
           "image": null
         },
         {
-          "text": "Iron Man",
+          "text": "Paul McCartney",
           "image": null
         }
       ],
-      "answer": 0,
+      "answer": null,
       "n": 21,
       "category": "ROUND 5: Entertainment"
     },
     {
-      "q": "What song did Anthony Joshua walk out to before his fight against Tyson Fury?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-57.png",
+      "q": "What is the highest grossing Christmas movie of all time?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-88.png",
       "options": [
         {
-          "text": "Shut Up, Stormzy",
+          "text": "The Grinch",
           "image": null
         },
         {
-          "text": "\"The Godfather\" theme, Nico Rota",
+          "text": "Miracle on 34th Street",
           "image": null
         },
         {
-          "text": "Wonderwall, Oasis",
+          "text": "Home Alone 2: Lost in New York",
           "image": null
         }
       ],
-      "answer": 2,
+      "answer": null,
       "n": 22,
       "category": "ROUND 5: Entertainment"
     },
     {
-      "q": "What is this Peep Show character called?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-56.png",
+      "q": "What festive tune made history as the first English-language song to be performed in space?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-86.png",
       "options": [
         {
-          "text": "Superhans",
+          "text": "Santa Claus Is Comin' to Town",
           "image": null
         },
         {
-          "text": "Mog",
+          "text": "Rudolph, the Red-Nosed Reindeer",
           "image": null
         },
         {
-          "text": "Gog",
+          "text": "Jingle Bells",
           "image": null
         }
       ],
-      "answer": 2,
+      "answer": null,
       "n": 23,
       "category": "ROUND 5: Entertainment"
     },
     {
-      "q": "Which music superstar appears in the latest instalment in the \"Meet the Parents\" franchise, Focker In-Law?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-58.png",
+      "q": "Titled \"The Christmas Invasion\", in what year did this iconic Doctor Who Christmas special first air?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-89.png",
       "options": [
         {
-          "text": "Sabrina Carpenter",
+          "text": "2008",
           "image": null
         },
         {
-          "text": "Taylor Swift",
+          "text": "2005",
           "image": null
         },
         {
-          "text": "Ariana Grande",
+          "text": "2009",
           "image": null
         }
       ],
-      "answer": 2,
+      "answer": null,
       "n": 24,
       "category": "ROUND 5: Entertainment"
     },
     {
-      "q": "At the end of the latest Wallace & Gromit film, Gromit outsmarts the villainous Feathers McGraw by replacing the priceless diamond he attempts to steal with which vegetable?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-24.png",
+      "q": "Over the course of \"A Christmas Carol\" how many ghosts appear before Ebenezer Scrooge?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-90.png",
       "options": [
         {
-          "text": "A Carrot",
+          "text": "4",
           "image": null
         },
         {
-          "text": "A Turnip",
+          "text": "2",
           "image": null
         },
         {
-          "text": "A Courgette",
+          "text": "3",
           "image": null
         }
       ],
-      "answer": 1,
+      "answer": null,
       "n": 25,
       "category": "ROUND 5: Entertainment"
     }

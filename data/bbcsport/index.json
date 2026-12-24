@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T01:20:05.186Z",
+  "updatedAt": "2026-12-24T23:43:50.415Z",
   "quizzes": [
+    {
+      "id": "cmdeen04w042o",
+      "url": "https://www.bbc.co.uk/sport/articles/cmdeen04w042o",
+      "title": "BBC Sport weekly quiz: When were Man Utd last bottom at Christmas?",
+      "description": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e799/live/ee663b20-febc-11f1-857b-116d6e26972c.png",
+      "publishedAt": "2026-12-24T07:23:37.339Z"
+    },
     {
       "id": "ck0538d355r5o",
       "url": "https://www.bbc.co.uk/sport/articles/ck0538d355r5o",

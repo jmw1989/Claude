@@ -1,13 +1,13 @@
 {
   "source": "QuizQuizQuiz",
   "url": "https://quizquizquiz.com/friday/",
-  "fetchedAt": "2026-12-18T08:30:34.882Z",
+  "fetchedAt": "2026-12-24T23:43:28.971Z",
   "fetchedVia": "jina",
-  "title": "The QuizQuizQuiz Friday Quiz, 18th December 2026",
-  "quizId": "1321",
+  "title": "The QuizQuizQuiz Christmas Day Friday Quiz, 25th December 2026",
+  "quizId": "1323",
   "submitUrl": "https://quizquizquiz.com/friday/submit",
   "hidden": {
-    "quiz_id": "1321",
+    "quiz_id": "1323",
     "email": "",
     "key": "",
     "time-taken": "0"
@@ -15,7 +15,7 @@
   "questions": [
     {
       "number": 1,
-      "q": "In which Charles Dickens novella would you find the characters Martha, Bob and Tiny Tim Cratchit?",
+      "q": "If Christmas Day is on a Saturday, what day is New Year's Eve?",
       "image": null,
       "fields": [
         {
@@ -26,7 +26,7 @@
     },
     {
       "number": 2,
-      "q": "In a 2005 film, Mentmore Towers in Buckinghamshire was used as the location for Wayne Manor - in 2026, an infestation of which animal led to the local council threatening the owner with losing it?",
+      "q": "In which book does Father Christmas appear as a long winter is ending, giving the protagonists gifts such as a sword, a bow and arrow, and a healing cordial?",
       "image": null,
       "fields": [
         {
@@ -37,7 +37,7 @@
     },
     {
       "number": 3,
-      "q": "The year Alexandra Burke's 'Hallelujah' was Christmas Number 1 in the UK, what song, by which artist, was Number 2?",
+      "q": "In the Gospel of Luke, what is the name of the cousin of Mary who is the mother of John the Baptist?",
       "image": null,
       "fields": [
         {
@@ -48,7 +48,7 @@
     },
     {
       "number": 4,
-      "q": "What classic 1906 novel begins with the three title characters' father, who works at the Foreign Office, being falsely arrested for spying?",
+      "q": "In 2021, the construction of a new football stadium was a significant contributing factor to an area of which city losing its UNESCO World Heritage status?",
       "image": null,
       "fields": [
         {
@@ -59,28 +59,28 @@
     },
     {
       "number": 5,
-      "q": "Give the code names of the five beaches used for the Normandy Landings on 6th June 1944.",
+      "q": "In a nationwide poll conducted by 'Songs of Praise' in 2020, name five of the UK's ten favourite Christmas carols.",
       "image": null,
       "fields": [
         {
           "name": "answer-5-0",
-          "label": "Normandy beach 1"
+          "label": "Carol 1"
         },
         {
           "name": "answer-5-1",
-          "label": "Normandy beach 2"
+          "label": "Carol 2"
         },
         {
           "name": "answer-5-2",
-          "label": "Normandy beach 3"
+          "label": "Carol 3"
         },
         {
           "name": "answer-5-3",
-          "label": "Normandy beach 4"
+          "label": "Carol 4"
         },
         {
           "name": "answer-5-4",
-          "label": "Normandy beach 5"
+          "label": "Carol 5"
         }
       ]
     }
