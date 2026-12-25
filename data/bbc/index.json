@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T23:43:50.067Z",
+  "updatedAt": "2026-12-25T14:24:16.124Z",
   "quizzes": [
+    {
+      "id": "cqr7gyk4y7r9o",
+      "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o",
+      "title": "BBC News Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+      "description": "How much attention did you pay to what happened in the world between January and March 2026?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-25T01:25:04.895Z"
+    },
     {
       "id": "c9e8553ee4zdo",
       "url": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo",
@@ -162,15 +170,6 @@
       "description": "How much attention did you pay to what happened in the world over the past seven days?",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9bab/live/a3edc430-9712-11f1-b2ab-0dd01740f9f6.jpg",
       "publishedAt": "2026-08-13T16:40:52.773Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "c4gx6yj56y6o",
-      "url": "https://www.bbc.co.uk/news/articles/c4gx6yj56y6o",
-      "title": "BBC News quiz of the week: Ed Sheeran got in trouble with the DVLA over which make of classic car?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8243/live/919838e0-91b0-11f1-a7ab-8b30adf0800a.jpg",
-      "publishedAt": "2026-08-06T18:35:54.971Z",
       "hasRiddle": true
     }
   ]
