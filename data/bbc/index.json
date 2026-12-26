@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T21:01:32.856Z",
+  "updatedAt": "2026-12-26T16:02:32.741Z",
   "quizzes": [
+    {
+      "id": "cmgll2pn877eo",
+      "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
+      "title": "BBC News Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-26T00:00:29.375Z"
+    },
     {
       "id": "cqr7gyk4y7r9o",
       "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o",
@@ -161,15 +169,6 @@
       "description": "How much attention did you pay to what happened in the world over the past seven days?",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/19a3/live/0be0eab0-9cb1-11f1-a291-b542ee92de7c.jpg",
       "publishedAt": "2026-08-20T17:44:31.009Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "c2lq28xvw8po",
-      "url": "https://www.bbc.co.uk/news/articles/c2lq28xvw8po",
-      "title": "BBC News quiz of the week: What was used to smuggle Donald Trump off Air Force One?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9bab/live/a3edc430-9712-11f1-b2ab-0dd01740f9f6.jpg",
-      "publishedAt": "2026-08-13T16:40:52.773Z",
       "hasRiddle": true
     }
   ]
