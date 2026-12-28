@@ -1,6 +1,106 @@
 {
   "quizzes": [
     {
+      "id": "2026-dec-26",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-links-joan-jett-and-diana-princess-of-wales-the-saturday-quiz",
+      "title": "What links Joan Jett and Diana, Princess of Wales? The Saturday quiz",
+      "description": "From agave, barley and grapes to the medieval Feast of Fools and Roman Saturnalia, test your knowledge with the Saturday quiz",
+      "image": "https://i.guim.co.uk/img/media/e198f761a02ead321d0e3e5fb46217db4aee45a5/236_0_3001_2400/master/3001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f80de936ff75077ad7519842f8d82a8f",
+      "publishedAt": "2026-12-26T07:00:16.000Z",
+      "questions": [
+        {
+          "number": 1,
+          "q": "Which bird was traditionally hunted in Ireland on 26 December?",
+          "answer": "Wren.",
+          "category": null
+        },
+        {
+          "number": 2,
+          "q": "Which woman, in 1548, had England’s first Protestant royal funeral?",
+          "answer": "Catherine Parr.",
+          "category": null
+        },
+        {
+          "number": 3,
+          "q": "What is crossed by the Queensferry Crossing?",
+          "answer": "Firth of Forth.",
+          "category": null
+        },
+        {
+          "number": 4,
+          "q": "On which TV show do you try to avoid joining the 1p Club?",
+          "answer": "Deal Or No Deal.",
+          "category": null
+        },
+        {
+          "number": 5,
+          "q": "Relative to its size, which major planet has the largest moon?",
+          "answer": "Earth.",
+          "category": null
+        },
+        {
+          "number": 6,
+          "q": "In Australia, oxbow lakes are known by what local name?",
+          "answer": "Billabongs.",
+          "category": null
+        },
+        {
+          "number": 7,
+          "q": "Which 60s group was mocked as the Prefab Four?",
+          "answer": "The Monkees.",
+          "category": null
+        },
+        {
+          "number": 8,
+          "q": "In which city was the Decembrist revolt launched in 1825?",
+          "answer": "St Petersburg.",
+          "category": null
+        },
+        {
+          "number": 9,
+          "q": "Diana, Princess of Wales; Joan Jett; Jean Seberg?",
+          "answer": "Played on screen by Kristen Stewart: Spencer; The Runaways; Seberg.",
+          "category": "What links"
+        },
+        {
+          "number": 10,
+          "q": "E (6); S (3); W (11); N (20)?",
+          "answer": "Cardinal compass points and corresponding numbers on a dartboard.",
+          "category": "What links"
+        },
+        {
+          "number": 11,
+          "q": "Cook; Cook a Wolf; Cook Everything; Eat?",
+          "answer": "Culinary book titles, missing “How to …”: Delia Smith; MFK Fisher; Mark Bittman; Nigella Lawson.",
+          "category": "What links"
+        },
+        {
+          "number": 12,
+          "q": "Plan 9 From Outer Space; Lord Halifax; ex-Man Utd executive; The Equalizer?",
+          "answer": "Ed/Woods: (directed by) Ed Wood; (politician) Edward Wood; Ed Woodward; Edward Woodward.",
+          "category": "What links"
+        },
+        {
+          "number": 13,
+          "q": "Agave; barley; grapes; juniper; sugar cane?",
+          "answer": "Defining ingredient for making major spirits: tequila; whisky; brandy; gin; rum.",
+          "category": "What links"
+        },
+        {
+          "number": 14,
+          "q": "Huddersfield Town and Arsenal; Derby County and Nottingham Forest; Liverpool and Blackburn Rovers?",
+          "answer": "Managers winning top flight title with two different football clubs: Herbert Chapman; Brian Clough; Kenny Dalglish.",
+          "category": "What links"
+        },
+        {
+          "number": 15,
+          "q": "Babylonian Sacaea; Athenian Kronia; Roman Saturnalia; medieval Feast of Fools?",
+          "answer": "Historical festivities in which social hierarchies were inverted.",
+          "category": "What links"
+        }
+      ]
+    },
+    {
       "id": "2026-dec-19",
       "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/what-links-pretoria-juba-and-seoul-the-saturday-quiz",
       "title": "What links Pretoria, Juba and Seoul? The Saturday quiz",
@@ -1701,5 +1801,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T16:02:31.445Z"
+  "updatedAt": "2026-12-28T22:00:37.175Z"
 }

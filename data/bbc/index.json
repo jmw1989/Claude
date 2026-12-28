@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-26T16:02:32.741Z",
+  "updatedAt": "2026-12-28T22:00:38.044Z",
   "quizzes": [
+    {
+      "id": "c9gkkypnxnyzo",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo",
+      "title": "BBC News Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?",
+      "description": "How much attention did you pay to what happened in the world over the last three months of 2026?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/77d5/live/920ec200-02ba-11f2-8f7a-674c63c71558.jpg",
+      "publishedAt": "2026-12-28T01:01:56.864Z"
+    },
+    {
+      "id": "cmd773pyq2pyo",
+      "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo",
+      "title": "BBC News Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+      "description": "How much attention did you pay to what happened in the world between July and September?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6309/live/86dcc020-fef6-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T23:51:05.484Z"
+    },
     {
       "id": "cmgll2pn877eo",
       "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
@@ -151,24 +167,6 @@
       "description": "How much attention did you pay to what happened in the world over the past seven days?",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9df0/live/d4a09b20-a77a-11f1-b109-879e35c24276.jpg",
       "publishedAt": "2026-09-03T16:20:31.760Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "cx2z4np5pnyo",
-      "url": "https://www.bbc.co.uk/news/articles/cx2z4np5pnyo",
-      "title": "BBC News quiz of the week: Who is taking over as Gilderoy Lockhart in HBO's Harry Potter?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aaff/live/e2be0f90-a2ab-11f1-a291-b542ee92de7c.jpg",
-      "publishedAt": "2026-08-27T17:04:46.253Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "cm2gmnvj4dyo",
-      "url": "https://www.bbc.co.uk/news/articles/cm2gmnvj4dyo",
-      "title": "Weekly quiz: Where did builders find £7.6m worth of gold bars and coins?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/19a3/live/0be0eab0-9cb1-11f1-a291-b542ee92de7c.jpg",
-      "publishedAt": "2026-08-20T17:44:31.009Z",
       "hasRiddle": true
     }
   ]
