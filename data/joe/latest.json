@@ -1,135 +1,130 @@
 {
   "source": "JOE",
-  "week": 535,
-  "title": "The JOE Friday Pub Quiz: week 535",
-  "description": "MERRY QUIZMASSSS   Welcome to the 535th JOE Friday Pub Quiz, which happens to be my very first Christmas quiz, since taking over as Chief Quiz Creator last…",
-  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-535",
-  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-2-Images-2026-12-23T170159.091.png",
+  "week": 536,
+  "title": "The JOE Friday Pub Quiz: week 536",
+  "description": "Welcome to the last Pub Quiz of 2026! What a year it has been, from election shocks to World Cups, and literally everything in-between, it might be easier…",
+  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-536",
+  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-40.png",
   "publishedAt": null,
-  "fetchedAt": "2026-12-28T21:59:44.216Z",
+  "fetchedAt": "2027-01-01T00:54:22.924Z",
   "status": "needs-answers",
   "parser": "qb-config",
-  "fetchedVia": "allorigins",
+  "fetchedVia": "jina",
   "questions": [
     {
-      "q": "Every year, the Christmas tree installed in London's Trafalgar Square is a gift from which country?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-65.png",
+      "q": "In which country are New Year's celebrations traditionally known as Hogmanay?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-100.png",
       "options": [
         {
-          "text": "The USA",
+          "text": "Norway",
+          "image": null
+        },
+        {
+          "text": "Scotland",
           "image": null
         },
         {
           "text": "Germany",
           "image": null
+        }
+      ],
+      "answer": null,
+      "n": 1
+    },
+    {
+      "q": "While 2026 has been the Year of the (Fire) Horse, what is the Chinese Zodiac sign for 2027?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-29T215109.152.png",
+      "options": [
+        {
+          "text": "Goat",
+          "image": null
         },
         {
-          "text": "Norway",
+          "text": "Snake",
+          "image": null
+        },
+        {
+          "text": "Ox",
           "image": null
         }
       ],
       "answer": null,
-      "n": 1,
-      "category": "ROUND 1: General Knowledge"
+      "n": 2
     },
     {
-      "q": "Lapland is a region within which country?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-69.png",
+      "q": "In which month of 2026 did Keir Starmer’s time as UK Prime Minister come to an end?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-99.png",
       "options": [
         {
-          "text": "Finland",
+          "text": "May",
           "image": null
         },
         {
-          "text": "Canada",
+          "text": "June",
           "image": null
         },
         {
-          "text": "Estonia",
+          "text": "July",
           "image": null
         }
       ],
       "answer": null,
-      "n": 2,
-      "category": "ROUND 1: General Knowledge"
+      "n": 3
     },
     {
-      "q": "Which US president is known for famously trying to ban Christmas trees from the White House?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-68.png",
+      "q": "In Spain, a New Year's tradition sees people rapidly consume what type of fruit as the clock strikes midnight?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-29T220027.029.png",
       "options": [
         {
-          "text": "Abraham Lincoln",
+          "text": "Figs",
           "image": null
         },
         {
-          "text": "Theodore Roosevelt",
+          "text": "Tomatoes",
           "image": null
         },
         {
-          "text": "John F. Kennedy",
+          "text": "Grapes",
           "image": null
         }
       ],
       "answer": null,
-      "n": 3,
-      "category": "ROUND 1: General Knowledge"
+      "n": 4
     },
     {
-      "q": "If you count every gift given throughout The Twelve Days of Christmas, how many presents would you receive altogether?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-70.png",
+      "q": "In April, NASA astronauts made history by travelling around the far side of the Moon aboard the spacecraft pictured below. Which Greek deity was the mission named after?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-34.png",
       "options": [
         {
-          "text": "364",
+          "text": "Artemis",
           "image": null
         },
         {
-          "text": "288",
+          "text": "Poseidon",
           "image": null
         },
         {
-          "text": "78",
+          "text": "Athena",
           "image": null
         }
       ],
       "answer": null,
-      "n": 4,
-      "category": "ROUND 1: General Knowledge"
+      "n": 5
     },
     {
-      "q": "Where in the world is the greeting \"Mele Kalikimaka\" used at Christmas time?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-71.png",
+      "q": "Just in 2026, how many different managers have Tottenham Hotspur had?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-29T221741.990.png",
       "options": [
         {
-          "text": "Australia",
+          "text": "Three",
           "image": null
         },
         {
-          "text": "Madagascar",
+          "text": "Four",
           "image": null
         },
         {
-          "text": "Hawaii",
-          "image": null
-        }
-      ],
-      "answer": null,
-      "n": 5,
-      "category": "ROUND 1: General Knowledge"
-    },
-    {
-      "q": "Last year, for one of the first times in history there was just one Premier League game on Boxing Day. Where was it held?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-92.png",
-      "options": [
-        {
-          "text": "St James' Park, Newcastle",
-          "image": null
-        },
-        {
-          "text": "Old Trafford, Manchester",
-          "image": null
-        },
-        {
-          "text": "Stamford Bridge, London",
+          "text": "Two",
           "image": null
         }
       ],
@@ -138,19 +133,19 @@
       "category": "ROUND 2: Sport"
     },
     {
-      "q": "The hit film Cool Runnings follows Jamaica's unlikely Olympic journey in which winter sport?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-76.png",
+      "q": "In cricket, who won the T20 Men's World Cup?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T104444.885.png",
       "options": [
         {
-          "text": "Skeleton",
+          "text": "New Zealand",
           "image": null
         },
         {
-          "text": "Cross-country skiing",
+          "text": "Australia",
           "image": null
         },
         {
-          "text": "Bobsleigh",
+          "text": "India",
           "image": null
         }
       ],
@@ -159,19 +154,19 @@
       "category": "ROUND 2: Sport"
     },
     {
-      "q": "In what year did this legendary set of Boxing Day fixtures take place?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-67.png",
+      "q": "In February, which legendary Premier League manager made a shock appearance at the Winter Olympic games, ringing the bell for the final lap of the men's biathlon relay?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T104954.232.png",
       "options": [
         {
-          "text": "1999",
+          "text": "Pep Guardiola",
           "image": null
         },
         {
-          "text": "2006",
+          "text": "Jurgen Klopp",
           "image": null
         },
         {
-          "text": "1963",
+          "text": "Claudio Ranieri",
           "image": null
         }
       ],
@@ -180,19 +175,19 @@
       "category": "ROUND 2: Sport"
     },
     {
-      "q": "When was the last time a team was bottom of the Premier League on Christmas Day and still went on to survive relegation?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-72.png",
+      "q": "At the 2026 Cheltenham Festival, who won the Gold Cup?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T130934.436.png",
       "options": [
         {
-          "text": "Wolves, 2022-23",
+          "text": "Jango Baie",
           "image": null
         },
         {
-          "text": "Southampton, 2024-25",
+          "text": "Jukebox Man",
           "image": null
         },
         {
-          "text": "Fulham, 2018-19",
+          "text": "Gaelic Warrior",
           "image": null
         }
       ],
@@ -201,19 +196,19 @@
       "category": "ROUND 2: Sport"
     },
     {
-      "q": "Where were this year's Winter Olympics held?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/GettyImages-2259741107-4.jpg",
+      "q": "The 2026 World Cup was the biggest in the tournament's history, so how many different countries competed?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T105352.300.png",
       "options": [
         {
-          "text": "France",
+          "text": "48",
           "image": null
         },
         {
-          "text": "Italy",
+          "text": "60",
           "image": null
         },
         {
-          "text": "Canada",
+          "text": "54",
           "image": null
         }
       ],
@@ -222,319 +217,319 @@
       "category": "ROUND 2: Sport"
     },
     {
-      "q": "In Love Actually, which song does Hugh Grant famously dance to as he makes his way down the stairs?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-77.png",
+      "q": "In this round, you’ll be shown an image capturing a big moment from 2026. All you have to do is identify the month in which the event took place and the photo was taken. So, in which month of 2026 did the event below take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T114932.877.png",
       "options": [
         {
-          "text": "Dancing Queen by ABBA",
+          "text": "June",
           "image": null
         },
         {
-          "text": "Step Into Christmas by Elton John",
+          "text": "August",
           "image": null
         },
         {
-          "text": "Jump (For My Love)\" by The Pointer Sisters",
+          "text": "July",
           "image": null
         }
       ],
       "answer": null,
       "n": 11,
-      "category": "ROUND 3: Christmas Movies"
+      "category": "ROUND 3: This Year In Pictures"
     },
     {
-      "q": "What is the name of the snowy town at the centre of 'How the Grinch Stole Christmas?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-78.png",
+      "q": "In what month was a partial eclipse visible across most of Europe?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T115910.842.png",
       "options": [
         {
-          "text": "Whoville",
+          "text": "August",
           "image": null
         },
         {
-          "text": "Whotown",
+          "text": "September",
           "image": null
         },
         {
-          "text": "Tinseltown",
+          "text": "June",
           "image": null
         }
       ],
       "answer": null,
       "n": 12,
-      "category": "ROUND 3: Christmas Movies"
+      "category": "ROUND 3: This Year In Pictures"
     },
     {
-      "q": "In Home Alone, what nickname do burglars Harry and Marv give themselves?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-79-vnvjta.png",
+      "q": "In what month did \"Count Binface\" stand as Nigel Farage's only serious challenger in the Clacton by-election?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T121455.518.png",
       "options": [
         {
-          "text": "The Flying Bandits",
+          "text": "May",
           "image": null
         },
         {
-          "text": "The Holiday Bandits",
+          "text": "September",
           "image": null
         },
         {
-          "text": "The Wet Bandits",
+          "text": "August",
           "image": null
         }
       ],
       "answer": null,
       "n": 13,
-      "category": "ROUND 3: Christmas Movies"
+      "category": "ROUND 3: This Year In Pictures"
     },
     {
-      "q": "In Elf, what job does Buddy's biological father Walter have?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-80.png",
+      "q": "When did US forces capture then-Venezuelan President Nicolás Maduro?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T120050.961.png",
       "options": [
         {
-          "text": "Accountant",
+          "text": "January",
           "image": null
         },
         {
-          "text": "Children's book publisher",
+          "text": "November",
           "image": null
         },
         {
-          "text": "Advertising executive",
+          "text": "February",
           "image": null
         }
       ],
       "answer": null,
       "n": 14,
-      "category": "ROUND 3: Christmas Movies"
+      "category": "ROUND 3: This Year In Pictures"
     },
     {
-      "q": "What is the name of James Stewart's main character role in the Christmas classic It's a Wonderful Life?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-81.png",
+      "q": "In what month did Taylor Swift and Travis Kelce's wedding take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-36.png",
       "options": [
         {
-          "text": "Harry Bailey",
+          "text": "April",
           "image": null
         },
         {
-          "text": "Martin Bailey",
+          "text": "July",
           "image": null
         },
         {
-          "text": "George Bailey",
+          "text": "May",
           "image": null
         }
       ],
       "answer": null,
       "n": 15,
-      "category": "ROUND 3: Christmas Movies"
+      "category": "ROUND 3: This Year In Pictures"
     },
     {
-      "q": "What city is this?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-82.png",
+      "q": "Which movie was the big winner at this year's Oscars, picking up SIX Academy Awards?",
+      "image": "https://assets.joe.co.uk/uploads/2026/10/GettyImages-160290483-3.jpg",
       "options": [
         {
-          "text": "Tallinn, Estonia",
+          "text": "Sinners",
           "image": null
         },
         {
-          "text": "Stockholm, Sweden",
+          "text": "Sentimental Value",
           "image": null
         },
         {
-          "text": "Riga, Latvia",
+          "text": "One Battle After Another",
           "image": null
         }
       ],
       "answer": null,
       "n": 16,
-      "category": "ROUND 4: Wintry Cities"
+      "category": "ROUND 4: Entertainment"
     },
     {
-      "q": "What city is this?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-29.png",
+      "q": "In September, Céline Dion made her long-awaited return to the stage with a 10-night residency in which European city?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T110853.325.png",
       "options": [
         {
-          "text": "Toronto, Canada",
+          "text": "Paris",
           "image": null
         },
         {
-          "text": "New York, USA",
+          "text": "Rome",
           "image": null
         },
         {
-          "text": "London, UK",
+          "text": "Madrid",
           "image": null
         }
       ],
       "answer": null,
       "n": 17,
-      "category": "ROUND 4: Wintry Cities"
+      "category": "ROUND 4: Entertainment"
     },
     {
-      "q": "What city is this?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-83.png",
+      "q": "Which music icon sang alongside Bad Bunny during his Super Bowl halftime show performance?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T112113.290.png",
       "options": [
         {
-          "text": "Krakow, Poland",
+          "text": "Shakira",
           "image": null
         },
         {
-          "text": "Reykjavík, Iceland",
+          "text": "Lady Gaga",
           "image": null
         },
         {
-          "text": "Warsaw, Poland",
+          "text": "Selena Gomez",
           "image": null
         }
       ],
       "answer": null,
       "n": 18,
-      "category": "ROUND 4: Wintry Cities"
+      "category": "ROUND 4: Entertainment"
     },
     {
-      "q": "What city is this?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-84.png",
+      "q": "In this year's series of the Celebrity Traitors, who was the longest surviving Traitor, making it all the way to the final, before losing the game?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T113140.916.png",
       "options": [
         {
-          "text": "Cologne, Germany",
+          "text": "Kenny",
           "image": null
         },
         {
-          "text": "York, UK",
+          "text": "James Acaster",
           "image": null
         },
         {
-          "text": "Paris, France",
+          "text": "Maya Jama",
           "image": null
         }
       ],
       "answer": null,
       "n": 19,
-      "category": "ROUND 4: Wintry Cities"
+      "category": "ROUND 4: Entertainment"
     },
     {
-      "q": "What city is this?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-85.png",
+      "q": "Margot Robbie and Jacob Elordi co-starred in an adaptation of which classic gothic novel?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T113613.213.png",
       "options": [
         {
-          "text": "Rome, Italy",
+          "text": "Frankenstein, Mary Shelley",
           "image": null
         },
         {
-          "text": "Florence, Italy",
+          "text": "Dracula, Bram Stoker",
           "image": null
         },
         {
-          "text": "Pisa, Italy",
+          "text": "Wuthering Heights, Emily Bronte",
           "image": null
         }
       ],
       "answer": null,
       "n": 20,
-      "category": "ROUND 4: Wintry Cities"
+      "category": "ROUND 4: Entertainment"
     },
     {
-      "q": "Which musician has been No. 1 at Christmas most often in the UK?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-87.png",
+      "q": "This narrow shipping channel between Iran on one side, and the UAE and Oman and the other, has been in the news almost every week this year. What is it called?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T124849.760.png",
       "options": [
         {
-          "text": "Mariah Carey",
+          "text": "The Strait of Hormuz",
           "image": null
         },
         {
-          "text": "George Michael",
+          "text": "Strait of Gibraltar",
           "image": null
         },
         {
-          "text": "Paul McCartney",
+          "text": "Strait of Malacca",
           "image": null
         }
       ],
       "answer": null,
       "n": 21,
-      "category": "ROUND 5: Entertainment"
+      "category": "ROUND 5: This Year in the News"
     },
     {
-      "q": "What is the highest grossing Christmas movie of all time?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-88.png",
+      "q": "In April, Viktor Orban was voted out of power in which European country, ending a 16-year tenure as Prime Minister?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T134221.874.png",
       "options": [
         {
-          "text": "The Grinch",
+          "text": "Romania",
           "image": null
         },
         {
-          "text": "Miracle on 34th Street",
+          "text": "Belarus",
           "image": null
         },
         {
-          "text": "Home Alone 2: Lost in New York",
+          "text": "Hungary",
           "image": null
         }
       ],
       "answer": null,
       "n": 22,
-      "category": "ROUND 5: Entertainment"
+      "category": "ROUND 5: This Year in the News"
     },
     {
-      "q": "What festive tune made history as the first English-language song to be performed in space?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-86.png",
+      "q": "In which US state did the tragic deaths of Renée Good and Alex Pretti, both at the hands of ICE agents, take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T122750.387.png",
       "options": [
         {
-          "text": "Santa Claus Is Comin' to Town",
+          "text": "Michigan",
           "image": null
         },
         {
-          "text": "Rudolph, the Red-Nosed Reindeer",
+          "text": "Missouri",
           "image": null
         },
         {
-          "text": "Jingle Bells",
+          "text": "Minnesota",
           "image": null
         }
       ],
       "answer": null,
       "n": 23,
-      "category": "ROUND 5: Entertainment"
+      "category": "ROUND 5: This Year in the News"
     },
     {
-      "q": "Titled \"The Christmas Invasion\", in what year did this iconic Doctor Who Christmas special first air?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-89.png",
+      "q": "Just this week, it was announced that the household of Pope Leo in Rome were gifted this pet dog, which they have now adopted. What is he called?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-35.png",
       "options": [
         {
-          "text": "2008",
+          "text": "Luigi",
           "image": null
         },
         {
-          "text": "2005",
+          "text": "Max",
           "image": null
         },
         {
-          "text": "2009",
+          "text": "John Paul",
           "image": null
         }
       ],
       "answer": null,
       "n": 24,
-      "category": "ROUND 5: Entertainment"
+      "category": "ROUND 5: This Year in the News"
     },
     {
-      "q": "Over the course of \"A Christmas Carol\" how many ghosts appear before Ebenezer Scrooge?",
-      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-90.png",
+      "q": "Finally, back in the US, November's midterm elections saw Democrats win Senate seats in a host of traditional Republican heartlands. But which of these states stayed red?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T134509.001.png",
       "options": [
         {
-          "text": "4",
+          "text": "Florida",
           "image": null
         },
         {
-          "text": "2",
+          "text": "Alaska",
           "image": null
         },
         {
-          "text": "3",
+          "text": "Texas",
           "image": null
         }
       ],
       "answer": null,
       "n": 25,
-      "category": "ROUND 5: Entertainment"
+      "category": "ROUND 5: This Year in the News"
     }
   ]
 }

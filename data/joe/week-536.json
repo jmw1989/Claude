@@ -1,0 +1,535 @@
+{
+  "source": "JOE",
+  "week": 536,
+  "title": "The JOE Friday Pub Quiz: week 536",
+  "description": "Welcome to the last Pub Quiz of 2026! What a year it has been, from election shocks to World Cups, and literally everything in-between, it might be easier…",
+  "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-536",
+  "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-40.png",
+  "publishedAt": null,
+  "fetchedAt": "2027-01-01T00:54:22.924Z",
+  "status": "needs-answers",
+  "parser": "qb-config",
+  "fetchedVia": "jina",
+  "questions": [
+    {
+      "q": "In which country are New Year's celebrations traditionally known as Hogmanay?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-100.png",
+      "options": [
+        {
+          "text": "Norway",
+          "image": null
+        },
+        {
+          "text": "Scotland",
+          "image": null
+        },
+        {
+          "text": "Germany",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 1
+    },
+    {
+      "q": "While 2026 has been the Year of the (Fire) Horse, what is the Chinese Zodiac sign for 2027?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-29T215109.152.png",
+      "options": [
+        {
+          "text": "Goat",
+          "image": null
+        },
+        {
+          "text": "Snake",
+          "image": null
+        },
+        {
+          "text": "Ox",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 2
+    },
+    {
+      "q": "In which month of 2026 did Keir Starmer’s time as UK Prime Minister come to an end?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-99.png",
+      "options": [
+        {
+          "text": "May",
+          "image": null
+        },
+        {
+          "text": "June",
+          "image": null
+        },
+        {
+          "text": "July",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 3
+    },
+    {
+      "q": "In Spain, a New Year's tradition sees people rapidly consume what type of fruit as the clock strikes midnight?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-29T220027.029.png",
+      "options": [
+        {
+          "text": "Figs",
+          "image": null
+        },
+        {
+          "text": "Tomatoes",
+          "image": null
+        },
+        {
+          "text": "Grapes",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 4
+    },
+    {
+      "q": "In April, NASA astronauts made history by travelling around the far side of the Moon aboard the spacecraft pictured below. Which Greek deity was the mission named after?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-34.png",
+      "options": [
+        {
+          "text": "Artemis",
+          "image": null
+        },
+        {
+          "text": "Poseidon",
+          "image": null
+        },
+        {
+          "text": "Athena",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 5
+    },
+    {
+      "q": "Just in 2026, how many different managers have Tottenham Hotspur had?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-29T221741.990.png",
+      "options": [
+        {
+          "text": "Three",
+          "image": null
+        },
+        {
+          "text": "Four",
+          "image": null
+        },
+        {
+          "text": "Two",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 6,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "In cricket, who won the T20 Men's World Cup?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T104444.885.png",
+      "options": [
+        {
+          "text": "New Zealand",
+          "image": null
+        },
+        {
+          "text": "Australia",
+          "image": null
+        },
+        {
+          "text": "India",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 7,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "In February, which legendary Premier League manager made a shock appearance at the Winter Olympic games, ringing the bell for the final lap of the men's biathlon relay?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T104954.232.png",
+      "options": [
+        {
+          "text": "Pep Guardiola",
+          "image": null
+        },
+        {
+          "text": "Jurgen Klopp",
+          "image": null
+        },
+        {
+          "text": "Claudio Ranieri",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 8,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "At the 2026 Cheltenham Festival, who won the Gold Cup?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T130934.436.png",
+      "options": [
+        {
+          "text": "Jango Baie",
+          "image": null
+        },
+        {
+          "text": "Jukebox Man",
+          "image": null
+        },
+        {
+          "text": "Gaelic Warrior",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 9,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "The 2026 World Cup was the biggest in the tournament's history, so how many different countries competed?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T105352.300.png",
+      "options": [
+        {
+          "text": "48",
+          "image": null
+        },
+        {
+          "text": "60",
+          "image": null
+        },
+        {
+          "text": "54",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 10,
+      "category": "ROUND 2: Sport"
+    },
+    {
+      "q": "In this round, you’ll be shown an image capturing a big moment from 2026. All you have to do is identify the month in which the event took place and the photo was taken. So, in which month of 2026 did the event below take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T114932.877.png",
+      "options": [
+        {
+          "text": "June",
+          "image": null
+        },
+        {
+          "text": "August",
+          "image": null
+        },
+        {
+          "text": "July",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 11,
+      "category": "ROUND 3: This Year In Pictures"
+    },
+    {
+      "q": "In what month was a partial eclipse visible across most of Europe?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T115910.842.png",
+      "options": [
+        {
+          "text": "August",
+          "image": null
+        },
+        {
+          "text": "September",
+          "image": null
+        },
+        {
+          "text": "June",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 12,
+      "category": "ROUND 3: This Year In Pictures"
+    },
+    {
+      "q": "In what month did \"Count Binface\" stand as Nigel Farage's only serious challenger in the Clacton by-election?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T121455.518.png",
+      "options": [
+        {
+          "text": "May",
+          "image": null
+        },
+        {
+          "text": "September",
+          "image": null
+        },
+        {
+          "text": "August",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 13,
+      "category": "ROUND 3: This Year In Pictures"
+    },
+    {
+      "q": "When did US forces capture then-Venezuelan President Nicolás Maduro?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T120050.961.png",
+      "options": [
+        {
+          "text": "January",
+          "image": null
+        },
+        {
+          "text": "November",
+          "image": null
+        },
+        {
+          "text": "February",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 14,
+      "category": "ROUND 3: This Year In Pictures"
+    },
+    {
+      "q": "In what month did Taylor Swift and Travis Kelce's wedding take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-36.png",
+      "options": [
+        {
+          "text": "April",
+          "image": null
+        },
+        {
+          "text": "July",
+          "image": null
+        },
+        {
+          "text": "May",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 15,
+      "category": "ROUND 3: This Year In Pictures"
+    },
+    {
+      "q": "Which movie was the big winner at this year's Oscars, picking up SIX Academy Awards?",
+      "image": "https://assets.joe.co.uk/uploads/2026/10/GettyImages-160290483-3.jpg",
+      "options": [
+        {
+          "text": "Sinners",
+          "image": null
+        },
+        {
+          "text": "Sentimental Value",
+          "image": null
+        },
+        {
+          "text": "One Battle After Another",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 16,
+      "category": "ROUND 4: Entertainment"
+    },
+    {
+      "q": "In September, Céline Dion made her long-awaited return to the stage with a 10-night residency in which European city?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T110853.325.png",
+      "options": [
+        {
+          "text": "Paris",
+          "image": null
+        },
+        {
+          "text": "Rome",
+          "image": null
+        },
+        {
+          "text": "Madrid",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 17,
+      "category": "ROUND 4: Entertainment"
+    },
+    {
+      "q": "Which music icon sang alongside Bad Bunny during his Super Bowl halftime show performance?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T112113.290.png",
+      "options": [
+        {
+          "text": "Shakira",
+          "image": null
+        },
+        {
+          "text": "Lady Gaga",
+          "image": null
+        },
+        {
+          "text": "Selena Gomez",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 18,
+      "category": "ROUND 4: Entertainment"
+    },
+    {
+      "q": "In this year's series of the Celebrity Traitors, who was the longest surviving Traitor, making it all the way to the final, before losing the game?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T113140.916.png",
+      "options": [
+        {
+          "text": "Kenny",
+          "image": null
+        },
+        {
+          "text": "James Acaster",
+          "image": null
+        },
+        {
+          "text": "Maya Jama",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 19,
+      "category": "ROUND 4: Entertainment"
+    },
+    {
+      "q": "Margot Robbie and Jacob Elordi co-starred in an adaptation of which classic gothic novel?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T113613.213.png",
+      "options": [
+        {
+          "text": "Frankenstein, Mary Shelley",
+          "image": null
+        },
+        {
+          "text": "Dracula, Bram Stoker",
+          "image": null
+        },
+        {
+          "text": "Wuthering Heights, Emily Bronte",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 20,
+      "category": "ROUND 4: Entertainment"
+    },
+    {
+      "q": "This narrow shipping channel between Iran on one side, and the UAE and Oman and the other, has been in the news almost every week this year. What is it called?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T124849.760.png",
+      "options": [
+        {
+          "text": "The Strait of Hormuz",
+          "image": null
+        },
+        {
+          "text": "Strait of Gibraltar",
+          "image": null
+        },
+        {
+          "text": "Strait of Malacca",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 21,
+      "category": "ROUND 5: This Year in the News"
+    },
+    {
+      "q": "In April, Viktor Orban was voted out of power in which European country, ending a 16-year tenure as Prime Minister?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T134221.874.png",
+      "options": [
+        {
+          "text": "Romania",
+          "image": null
+        },
+        {
+          "text": "Belarus",
+          "image": null
+        },
+        {
+          "text": "Hungary",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 22,
+      "category": "ROUND 5: This Year in the News"
+    },
+    {
+      "q": "In which US state did the tragic deaths of Renée Good and Alex Pretti, both at the hands of ICE agents, take place?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T122750.387.png",
+      "options": [
+        {
+          "text": "Michigan",
+          "image": null
+        },
+        {
+          "text": "Missouri",
+          "image": null
+        },
+        {
+          "text": "Minnesota",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 23,
+      "category": "ROUND 5: This Year in the News"
+    },
+    {
+      "q": "Just this week, it was announced that the household of Pope Leo in Rome were gifted this pet dog, which they have now adopted. What is he called?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-2-Images-35.png",
+      "options": [
+        {
+          "text": "Luigi",
+          "image": null
+        },
+        {
+          "text": "Max",
+          "image": null
+        },
+        {
+          "text": "John Paul",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 24,
+      "category": "ROUND 5: This Year in the News"
+    },
+    {
+      "q": "Finally, back in the US, November's midterm elections saw Democrats win Senate seats in a host of traditional Republican heartlands. But which of these states stayed red?",
+      "image": "https://assets.joe.co.uk/uploads/2026/12/Website-Image-_-Full-Bleed-2026-12-30T134509.001.png",
+      "options": [
+        {
+          "text": "Florida",
+          "image": null
+        },
+        {
+          "text": "Alaska",
+          "image": null
+        },
+        {
+          "text": "Texas",
+          "image": null
+        }
+      ],
+      "answer": null,
+      "n": 25,
+      "category": "ROUND 5: This Year in the News"
+    }
+  ]
+}

@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T22:00:38.044Z",
+  "updatedAt": "2027-01-01T00:54:41.893Z",
   "quizzes": [
+    {
+      "id": "cqlyyw01jx87o",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o",
+      "title": "BBC News weekly quiz: Which famous location does this puppy call his new home?",
+      "description": "How much attention did you pay to what happened in the world over the past seven days?",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d683/live/292f6280-053a-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-31T17:03:13.225Z"
+    },
     {
       "id": "c9gkkypnxnyzo",
       "url": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo",
@@ -158,15 +166,6 @@
       "description": "How much attention did you pay to what happened in the world over the past seven days?",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4efd/live/595695a0-ad33-11f1-a540-61c3f7fc4e6c.jpg",
       "publishedAt": "2026-09-11T00:09:38.534Z",
-      "hasRiddle": true
-    },
-    {
-      "id": "cr4v2d2q4w5o",
-      "url": "https://www.bbc.co.uk/news/articles/cr4v2d2q4w5o",
-      "title": "BBC News quiz of the week: What has been named TikTok's UK song of the summer?",
-      "description": "How much attention did you pay to what happened in the world over the past seven days?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9df0/live/d4a09b20-a77a-11f1-b109-879e35c24276.jpg",
-      "publishedAt": "2026-09-03T16:20:31.760Z",
       "hasRiddle": true
     }
   ]
