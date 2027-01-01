@@ -1,0 +1,88 @@
+{
+  "source": "QuizQuizQuiz",
+  "url": "https://quizquizquiz.com/friday/",
+  "fetchedAt": "2027-01-01T15:28:23.025Z",
+  "fetchedVia": "jina",
+  "title": "The QuizQuizQuiz Thursday Quiz, 31st December 2026",
+  "quizId": "1325",
+  "submitUrl": "https://quizquizquiz.com/friday/submit",
+  "hidden": {
+    "quiz_id": "1325",
+    "email": "",
+    "key": "",
+    "time-taken": "0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "q": "Which word links a minor hobbit, a minor Muppet, a role on a film set, a colloquial word for \"boss\", and a type of tape?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-1-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "q": "Bossa nova is a genre of music with its origins in which South American country?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-2-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "q": "Which hit BBC drama which began in 2020 was created by former investment bankers Mickey Down and Konrad Kay?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-3-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "q": "Which word, now a somewhat derogatory verb in English meaning to act submissively and obsequiously, comes from a Chinese word for the act of kneeling and touching your forehead to the ground in homage?",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-4-0",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "q": "George Michael released seven studio albums in the UK - two with Wham! and five solo. Name five of them. [so, not including Hits collections, must be studio albums]",
+      "image": null,
+      "fields": [
+        {
+          "name": "answer-5-0",
+          "label": "Wham!/George Michael album 1"
+        },
+        {
+          "name": "answer-5-1",
+          "label": "Wham!/George Michael album 2"
+        },
+        {
+          "name": "answer-5-2",
+          "label": "Wham!/George Michael album 3"
+        },
+        {
+          "name": "answer-5-3",
+          "label": "Wham!/George Michael album 4"
+        },
+        {
+          "name": "answer-5-4",
+          "label": "Wham!/George Michael album 5"
+        }
+      ]
+    }
+  ]
+}
