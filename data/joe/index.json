@@ -4,8 +4,8 @@
       "week": 536,
       "title": "The JOE Friday Pub Quiz: week 536",
       "file": "week-536.json",
-      "status": "needs-answers",
-      "count": 25,
+      "status": "link-only",
+      "count": 0,
       "publishedAt": null,
       "url": "https://www.joe.co.uk/quizzes/the-joe-friday-pub-quiz-week-536"
     },
@@ -64,5 +64,5 @@
       "url": "https://www.joe.co.uk/quiz/the-joe-friday-pub-quiz-week-530-555967"
     }
   ],
-  "updatedAt": "2027-01-01T21:54:17.654Z"
+  "updatedAt": "2027-01-02T16:45:33.389Z"
 }
